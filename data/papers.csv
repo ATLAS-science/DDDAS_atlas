@@ -1,236 +1,236 @@
-edition,year,kind,title,people,session,programme
-3,2017,paper,"DDDAMS-Based Border Surveillance and Crowd Control via Aerostats, UAVs, and Ground Sensors",Seunghan Lee; Sara Minaeian; Yifei Yuan; Jian Liu; Young-Jun Son,,dddas2017b.txt
-3,2017,paper,Resilient Dynamic Data Driven Application Systems as a Service (rDaaS): A Design Overview,Salim Hariri; Cihan Tunc; Youakim Badr,,dddas2017b.txt
-3,2017,paper,Pulsar: Enabling Dynamic Data-Driven IoT Applications,Eduard Gibert Renart; Daniel Balouek-Thomert; Manish Parashar,,dddas2017b.txt
-3,2017,paper,High Performance Machine Learning (HPML) Framework to Support DDDAS Decision Support Systems: Design Overview,Gregory Ditzler; Salim Hariri; Ali Akoglu,,dddas2017b.txt
-3,2017,paper,Cybersecurity Policies and Their Impact on Dynamic Data Driven Application Systems,Conrad S. Tucker; Mathew Burrows; Kevin Lesniak; Samuel Klein,,dddas2017b.txt
-4,2020,keynote,Revisiting the Top Ten Ways that DDDAS Can Save the World,Sangtae Kim,,dddas2020.txt
-4,2020,keynote,New Observing Strategies for NASA Science,Michael S. Seablom,,dddas2020.txt
-4,2020,keynote,Predictive Digital Twins: Where Dynamic Data-Driven Learning Meets Physics-Based Modeling,Karen Willcox,,dddas2020.txt
-4,2020,keynote,Using Dynamic Data Driven Cyberinfrastructure for Next Generation Disaster Intelligence,Ilkay Altintas,,dddas2020.txt
-4,2020,keynote,Intelligent Contingency Management for Urban Air Mobility,Irene M. Gregory,,dddas2020.txt
-4,2020,paper,Predictive Digital Twins: Where Dynamic Data-Driven Learning Meets Physics-Based Modeling,Michael G. Kapteyn; Karen Willcox,,dddas2020.txt
-4,2020,paper,Dynamic Data-Driven Application Systems for NASA’s Science Mission Directorate,Michael S. Seablom; Florence W. Tan; Jacqueline J. LeMoigne,,dddas2020.txt
-4,2020,paper,Revisiting the Top Ten Ways that DDDAS Can Save the World with an Update in the BioInfoSciences Area and on the Energy Bridge,Shiyan Wang; Sangtae Kim,,dddas2020.txt
-4,2020,paper,Using Dynamic Data Driven Cyberinfrastructure for Next Generation Disaster Intelligence,Ilkay Altintas,,dddas2020.txt
-4,2020,paper,Intelligent Contingency Management for Urban Air Mobility,Irene M. Gregory; Newton H. Campbell; Natasha A. Neogi; Jon B. Holbrook; Jared A. Grauer; Barton J. Bacon; Patrick C. Murphy; Daniel D. Moerder; Benjamin M. Simmons; Michael J. Acheson; Thomas C. Britton; Jacob W. Cook,,dddas2020.txt
-4,2020,paper,A Dynamic Data Driven Applications Systems (DDDAS)-Based Digital Twin IoT Framework,Sarah Malik; Rakeen Rouf; Krzysztof Mazur; Antonios Kontsos,,dddas2020.txt
-4,2020,paper,A Hardware Testbed for Dynamic Data-Driven Aerospace Digital Twins,Stefanie J. Salinger; Michael G. Kapteyn; Cory Kays; Jacob V. R. Pretorius; Karen Willcox,,dddas2020.txt
-4,2020,paper,A DDDAS Protocol for Real-Time Large-Scale UAS Flight Coordination,David Sacharny; Thomas C. Henderson; Ejay Guo,,dddas2020.txt
-4,2020,paper,Data-Driven State Awareness for Fly-by-Feel Aerial Vehicles via Adaptive Time Series and Gaussian Process Regression Models,Shabbir Ahmed; Ahmad Amer; Carlos A. Varela; Fotis Kopsaftopoulos,,dddas2020.txt
-4,2020,paper,"Integrated Planning, Decision-Making, and Weather Modeling for UAS Navigating Complex Weather",John Bird; Katherine Glasheen; Eric Frew,,dddas2020.txt
-4,2020,paper,Microgrid Operational Planning Using Deviation Clustering Within a DDDAS Framework,Joshua Darville; Nurcin Celik,,dddas2020.txt
-4,2020,paper,Dynamic Data-Driven Self-healing Application for Phasor Measurement Unit Networks,Yanfeng Qu; Xin Liu; Jiaqi Yan; Dong Jin,,dddas2020.txt
-4,2020,paper,Interpretable Deep Attention Model for Multivariate Time Series Prediction in Building Energy Systems,Tryambak Gangopadhyay; Sin Yong Tan; Zhanhong Jiang; Soumik Sarkar,,dddas2020.txt
-4,2020,paper,Overcoming Stealthy Adversarial Attacks on Power Grid Load Predictions Through Dynamic Data Repair,Xingyu Zhou; Robert Canady; Yi Li; Xenofon Koutsoukos; Aniruddha Gokhale,,dddas2020.txt
-4,2020,paper,Uncertainty Analysis of Self-healed Composites with Machine Learning as Part of DDDAS,Sameer B. Mulani; Samit Roy; Bodiuzzaman Jony,,dddas2020.txt
-4,2020,paper,Active Search Methods to Predict Material Failure Under Intermittent Loading in the Serebrinksy-Ortiz Fatigue Model,Stephen Guth; Themistoklis Sapis,,dddas2020.txt
-4,2020,paper,Dynamic Data-Driven Distribution Tracking of Nanoparticle Morphology,Chiwoo Park; Yu Ding,,dddas2020.txt
-4,2020,paper,Machine Learning Algorithms for Improved Thermospheric Density Modeling,Herbert Turner; Maggie Zhang; David Gondelach; Richard Linares,,dddas2020.txt
-4,2020,paper,Dynamic Transfer Learning from Physics-Based Simulated SAR Imagery for Automatic Target Recognition,Ali Ahmadibeni; Branndon Jones; Damiyelle Smith; Amir Shirkhodaie,,dddas2020.txt
-4,2020,paper,Uncertainty Estimation for Semantic Segmentation of Hyperspectral Imagery,Aneesh Rangnekar; Emmett Ientilucci; Christopher Kanan; Matthew J. Hoffman,,dddas2020.txt
-4,2020,paper,Spectral Super Resolution with DCT Decomposition and Deep Residual Learning,Raghunath Sai Puttagunta; Renlong Hang; Zhu Li; Shuvra S. Bhattacharyya; George York,,dddas2020.txt
-4,2020,paper,Active Scene Classification via Dynamically Learning Prototypical Views,Zachary A. Daniels; Dimitris N. Metaxas,,dddas2020.txt
-4,2020,paper,Informative Ensemble Kalman Learning for Neural Structure,Margaret Trautner; Gabriel Margolis; Sai Ravela,,dddas2020.txt
-4,2020,paper,Reachability Analysis Based Tracking: Applications to Non-cooperative Space Object Tracking,Zach Hall; Puneet Singla,,dddas2020.txt
-4,2020,paper,Sparse Regression and Adaptive Feature Generation for the Discovery of Dynamical Systems,Chinmay S. Kulkarni; Abhinav Gupta; Pierre F. J. Lermusiaux,,dddas2020.txt
-4,2020,paper,Improving Prediction Confidence in Learning-Enabled Autonomous Systems,Dimitrios Boursinos; Xenofon Koutsoukos,,dddas2020.txt
-4,2020,paper,Physics-Based SAR Modeling and Simulation for Large-Scale Data Generation of Multi-platform Vehicles for Deep Learning-Based ATR,Branndon Jones; Ali Ahmadibeni; Maxine Beard; Amir Shirkhodaie,,dddas2020.txt
-4,2020,paper,Towards Provably Correct Probabilistic Flight Systems,Elkin Cruz-Camacho; Saswata Paul; Fotis Kopsaftopoulos; Carlos A. Varela,,dddas2020.txt
-4,2020,paper,Dynamic Data-Driven Formal Progress Envelopes for Distributed Algorithms,Saswata Paul; Fotis Kopsaftopoulos; Stacy Patterson; Carlos A. Varela,,dddas2020.txt
-4,2020,paper,Dynamic Sensor Processing for Securing Unmanned Vehicles,Raul Quinonez; Luis Salazar; Jairo Giraldo; Alvaro A. Cardenas,,dddas2020.txt
-4,2020,paper,A Scalable Mixture Model Based Defense Against Data Poisoning Attacks on Classifiers,Xi Li; David J. Miller; Zhen Xiang; George Kesidis,,dddas2020.txt
-4,2020,paper,Resilient Machine Learning (rML) Ensemble Against Adversarial Machine Learning Attacks,Likai Yao; Cihan Tunc; Pratik Satam; Salim Hariri,,dddas2020.txt
-4,2020,paper,Data-Based Defense-in-Depth of Critical Systems,Styliani Pantopoulou; Pola Lydia Lagari; Clive H. Townsend; Lefteri Tsoukalas,,dddas2020.txt
-4,2020,paper,Physics-Driven Machine Learning for Time-Optimal Path Planning in Stochastic Dynamic Flows,Rohit Chowdhury; Deepak N. Subramani,,dddas2020.txt
-4,2020,paper,Discovering Laws from Observations: A Data-Driven Approach,Chenzhong Yin; Gaurav Gupta; Paul Bogdan,,dddas2020.txt
-4,2020,paper,An On-Demand Weather Avoidance System for Small Aircraft Flight Path Routing,Eric Lyons; David Westbrook; Andrew Grote; George Papadimitriou; Komal Thareja; Cong Wang; Michael Zink; Ewa Deelman; Anirban Mandal; Paul Ruth,,dddas2020.txt
-4,2020,paper,"Dynamic, Data-Driven Hyperspectral Image Classification on Resource-Constrained Platforms",Lei Pan; Rijun Liao; Zhu Li; Shuvra S. Bhattacharyya,,dddas2020.txt
-4,2020,paper,Semi-supervised Visual Tracking Based on Variational Siamese Network,Liang Xu; Ruixin Niu,,dddas2020.txt
-4,2020,paper,Occlusion Detection for Dynamic Adaptation,Zachary Mulhollan; Aneesh Rangnekar; Anthony Vodacek; Matthew J. Hoffman,,dddas2020.txt
-4,2020,paper,PNEUMON: A DDDAS Framework to Detect Fatigue and Dyspnea in COPD,Varun Kanal; Andrew Miller; Diego Vester; Jackson Liller; Maria Kyrarini; Glenn Wylie; Michael J. Falvo; Fillia Makedon,,dddas2020.txt
-4,2020,panel,Impact of DDDAS/InfoSymbiotics in the Industrial Sector,Daniel Abramovitch; Sandeep Gogineni; Cory Kays; Chung-Sheng Li; Jose Moreira; Chitra Sivanandam; Nurali Virani,,dddas2020.txt
-4,2020,panel,AI/ML Applications for Aerospace and Defense,Kishore K. Reddy; Amit Surana; Paul Kodzwa; Shane Zable; Richard LaRowe; Eric Brewer; Steven Burd,,dddas2020.txt
-4,2020,panel,Future Direction of DDDAS/InfoSymbiotics and Collaborations with Related Initiatives,Erik Blasch; Robert Bohn; Jahla Gato; Edward McLarney; Jasmin Ratchford; Sonia Sachs,,dddas2020.txt
-5,2022,keynote,DDDAS for Systems Analytics in Applied Mechanics,Yuri Bazilevs,,dddas2022.txt
-5,2022,keynote,Computing for Emerging Aerospace Autonomous Vehicles,Sertac Karaman,,dddas2022.txt
-5,2022,keynote,From Genomics to Therapeutics: Single-Cell Dissection and Manipulation of Disease Circuitry,Manolis Kellis,,dddas2022.txt
-5,2022,keynote,Data Augmentation to Improve Adversarial Robustness of AI-Based Network Security Monitoring,Nathaniel D. Bastian,,dddas2022.txt
-5,2022,keynote,Improving Predictive Models for Environmental Monitoring using Distributed Spacecraft Autonomy,Sreeja Nag,,dddas2022.txt
-5,2022,keynote,Towards Continual Unsupervised Data Driven Adaptive Learning,Andreas Savakis,,dddas2022.txt
-5,2022,panel,Panel on Wildfires,Frederica Darema (moderator); Sreeja Nag (moderator); Ilkay Altintas; Jan Coen; Fatemeh Afghah; Milton Halem; Thomas Huang; Mrinal Kumar; Kamran Mohseni,,dddas2022.txt
-5,2022,panel,Seismic and Nuclear Explosion Monitoring Panel,Eli Baker; Karianne Bergen; Abdullah Mueen; Delaine Reiter; William Rodi; Jesse Williams,,dddas2022.txt
-5,2022,paper,Generalized Multifidelity Active Learning for Gaussian-process-based Reliability Analysis,Anirban Chaudhuri; Karen Willcox,,dddas2022.txt
-5,2022,paper,Essential Properties of a Multimodal Hypersonic Object Detection and Tracking System,Zachary Mulhollan; Marco Gamarra; Anthony Vodacek; Matthew J. Hoffman,,dddas2022.txt
-5,2022,paper,Dynamic Airspace Control via Spatial Network Morphing,David Sacharny; Thomas C. Henderson; Nicola Wernecke,,dddas2022.txt
-5,2022,paper,On Formal Verification of Data-Driven Flight Awareness: Leveraging the Cramér-Rao Lower Bound of Stochastic Functional Time Series Models,Peiyuan Zhou; Saswata Paul; Airin Dutta; Carlos A. Varela; Fotis Kopsaftopoulos,,dddas2022.txt
-5,2022,paper,Coupled Sensor Configuration and Path-Planning in a Multimodal Threat Field,Chase L. St. Laurent; Raghvendra V. Cowlagi,,dddas2022.txt
-5,2022,paper,Geometric Solution to Probabilistic Admissible Region Based Track Initialization,Utkarsh Ranjan Mishra; Weston Faber; Suman Chakravorty; Islam Hussein; Benjamin Sunderland; Siamak Hesar,,dddas2022.txt
-5,2022,paper,Radar Cross-Section Modeling of Space Debris,Justin K. A. Henry; Ram M. Narayanan; Puneet Singla,,dddas2022.txt
-5,2022,paper,High-Resolution Imaging Satellite Constellation,Xiaohua Li; Lhamo Dorje; Yezhan Wang; Yu Chen; Erika Ardiles-Cruz,,dddas2022.txt
-5,2022,paper,Reachability Analysis to Track Non-cooperative Satellite in Cislunar Regime,David Schwab; Roshan Eapen; Puneet Singla,,dddas2022.txt
-5,2022,paper,"Physics-Aware Machine Learning for Dynamic, Data-Driven Radar Target Recognition",Sevgi Z. Gurbuz,,dddas2022.txt
-5,2022,paper,DDDAS for Optimized Design and Management of 5G and Beyond 5G (6G) Networks,Nurcin Celik; Frederica Darema; Temitope Runsewe; Walid Saad; Abdurrahman Yavuz,,dddas2022.txt
-5,2022,paper,DDDAS-Based Learning for Edge Computing at 5G and Beyond 5G,Temitope Runsewe; Abdurrahman Yavuz; Nurcin Celik; Walid Saad,,dddas2022.txt
-5,2022,paper,Monitoring and Secure Communications for Small Modular Reactors,Maria Pantopoulou; Styliani Pantopoulou; Madeleine Roberts; Derek Kultgen; Lefteri Tsoukalas; Alexander Heifetz,,dddas2022.txt
-5,2022,paper,Data Augmentation of High-Rate Dynamic Testing via a Physics-Informed GAN Approach,Celso T. do Cabo; Mark Todisco; Zhu Mao,,dddas2022.txt
-5,2022,paper,Unsupervised Wave Physics-Informed Representation Learning for Guided Wavefield Reconstruction,Joel B. Harley; Benjamin Haeffele; Harsha Vardhan Tetali,,dddas2022.txt
-5,2022,paper,Passive Radio Frequency-Based 3D Indoor Positioning System via Ensemble Learning,Liangqi Yuan; Houlin Chen; Robert Ewing; Jia Li,,dddas2022.txt
-5,2022,paper,Deep Learning Approach for Data and Computing Efficient Situational Assessment and Awareness in Human Assistance and Disaster Response and Battlefield Damage Assessment Applications,Jie Wei; Weicong Feng; Erik Blasch; Philip Morrone; Erika Ardiles-Cruz; Alex Aved,,dddas2022.txt
-5,2022,paper,SpecAL: Towards Active Learning for Semantic Segmentation of Hyperspectral Imagery,Aneesh Rangnekar; Emmett Ientilucci; Christopher Kanan; Matthew J. Hoffman,,dddas2022.txt
-5,2022,paper,"Multimodal IR and RF Based Sensor System for Real-Time Human Target Detection, Identification, and Geolocation",Peng Cheng; Xinping Lin; Yunqi Zhang; Erik Blasch; Genshe Chen,,dddas2022.txt
-5,2022,paper,Learning Interacting Dynamic Systems with Neural Ordinary Differential Equations,Song Wen; Hao Wang; Dimitris N. Metaxas,,dddas2022.txt
-5,2022,paper,Relational Active Feature Elicitation for DDDAS,Nandini Ramanan; Phillip Odom; Erik Blasch; Kristian Kersting; Sriraam Natarajan,,dddas2022.txt
-5,2022,paper,Explainable Human-in-the-Loop Dynamic Data-Driven Digital Twins,Nan Zhang; Rami Bahsoon; Nikos Tziritas; Georgios Theodoropoulos,,dddas2022.txt
-5,2022,paper,Transmission Censoring and Information Fusion for Communication-Efficient Distributed Nonlinear Filtering,Ruixin Niu,,dddas2022.txt
-5,2022,paper,Distributed Estimation of the Pelagic Scattering Layer Using a Buoyancy Controlled Robotic System,Cong Wei; Derek A. Paley,,dddas2022.txt
-5,2022,paper,Towards a Data-Driven Bilinear Koopman Operator for Controlled Nonlinear Systems and Sensitivity Analysis,Damien Guého; Puneet Singla,,dddas2022.txt
-5,2022,paper,Tracking Dynamic Gaussian Density with a Theoretically Optimal Sliding Window Approach,Yinsong Wang; Yu Ding; Shahin Shahrampour,,dddas2022.txt
-5,2022,paper,Dynamic Data-Driven Digital Twins for Blockchain Systems,Georgios Diamantopoulos; Nikos Tziritas; Rami Bahsoon; Georgios Theodoropoulos,,dddas2022.txt
-5,2022,paper,Adversarial Forecasting Through Adversarial Risk Analysis Within a DDDAS Framework,Tahir Ekin; Roi Naveiro; Jose Manuel Camacho Rodriguez,,dddas2022.txt
-5,2022,paper,Power Grid Resilience: Data Gaps for Data-Driven Disruption Analysis,Maureen S. Golan; Javad Mohammadi; Erika Ardiles-Cruz; David Ferris; Philip Morrone,,dddas2022.txt
-5,2022,paper,Attack-Resilient Cyber-Physical System State Estimation for Smart Grid Digital Twin Design,M. Rana; S. Shetty; Alex Aved; Erika Ardiles-Cruz; David Ferris; Philip Morrone,,dddas2022.txt
-5,2022,paper,Applying DDDAS Principles for Realizing Optimized and Robust Deep Learning Models at the Edge,Robert Canady; Xingyu Zhou; Yogesh Barve; Daniel Balasubramanian; Aniruddha Gokhale,,dddas2022.txt
-5,2022,paper,DDDAS for Systems Analytics in Applied Mechanics,Artem Korobenko; S. Niu; X. Deng; E. Zhang; V. Srivastava; Yuri Bazilevs,,dddas2022.txt
-5,2022,paper,Towards Continual Unsupervised Data Driven Adaptive Learning,Andreas Savakis,,dddas2022.txt
-5,2022,paper,Using Dynamic Data Driven Cyberinfrastructure for Next Generation Disaster Intelligence,Ilkay Altintas,,dddas2022.txt
-5,2022,paper,Autonomous Unmanned Aerial Vehicle Systems in Wildfire Detection and Management-Challenges and Opportunities,Fatemeh Afghah,,dddas2022.txt
-5,2022,paper,Role of Autonomous Unmanned Aerial Systems in Prescribed Burn Projects,Mrinal Kumar; Roger Williams; Amit Sanyal,,dddas2022.txt
-5,2022,paper,"Towards a Dynamic Data Driven Wildfire Digital Twin (WDT): Impacts on Deforestation, Air Quality and Cardiopulmonary Disease",Milton Halem; A. K. Kochanski; J. Mandel; Jennifer Sleeman; B. Demoz; A. Bargteil; S. Patil; S. Shivadekar; A. Iorga; J. Dorband; J. Mackinnon; S. Chiao; Z. Yang; Yaacov Yesha; J. Sorkin; E. Kalnay; S. Safa; C. Da,,dddas2022.txt
-5,2022,paper,An Earth System Digital Twin for Air Quality Analysis,Thomas Huang; Sina Hasheminassab; Olga Kalashnikova; Kyo Lee; Joe Roberts,,dddas2022.txt
-5,2022,paper,Dynamic Data-Driven Downscaling to Quantify Extreme Rainfall and Flood Loss Risk,Anamitra Saha; Joaquin Salas; Sai Ravela,,dddas2022.txt
-5,2022,session,Aerospace Systems I,Frederica Darema,,dddas2022.txt
-5,2022,session,Aerospace Systems II,Artem Korobenko,,dddas2022.txt
-5,2022,session,Space Systems,Carlos A. Varela,,dddas2022.txt
-5,2022,session,Network Systems,Nurcin Celik,,dddas2022.txt
-5,2022,session,Systems Support Methods,Alex Aved,,dddas2022.txt
-5,2022,session,Deep Learning I and II,Luda Werbos,,dddas2022.txt
-5,2022,session,Tracking,Dimitris N. Metaxas,,dddas2022.txt
-5,2022,session,Security; Distributed Systems,Alex Aved,,dddas2022.txt
-6,2024,talk,Tutorial: Adversarial Learning: Secure and Robust,George Kesidis; David J. Miller,,dddas2024.txt
-6,2024,talk,Tutorial: Federated Learning,Panos Markopoulos,,dddas2024.txt
-6,2024,talk,Tutorial: Predictive Digital Twins: From Design to Deployment,Michael G. Kapteyn; Anirban Chaudhuri; Sebastian Henao-Garcia; Karen Willcox,,dddas2024.txt
-6,2024,keynote,Updating the Top Ten Ways that DDDAS Can Save the World: An Update from the World of Drug Discovery,Sangtae Kim,,dddas2024.txt
-6,2024,keynote,Two Foundational Wireless Technologies Born from Dynamic Data Driven Applications and Systems,Theodore S. Rappaport,,dddas2024.txt
-6,2024,keynote,AI and Beyond from the Technology Point of View,Chris White,,dddas2024.txt
-6,2024,panel,"S&T Advances through DDDAS, Reliable AI, and Digital Twins Approaches",Erik Blasch (moderator); Na Li; Walid Saad; Brett Savoie; Molei Tao; Vahid Tarokh; Chris White,,dddas2024.txt
-6,2024,keynote,Learning Dynamics with Language Models and Physics,Michael W. Mahoney,,dddas2024.txt
-6,2024,keynote,Mathematical and Computational Foundations for Predictive Digital Twins at Scale,Karen Willcox,,dddas2024.txt
-6,2024,paper,Online Fault Detection for Metal Additive Manufacturing with Data-Driven Time Series Models,Alvin Chen; Fotis Kopsaftopoulos; Sandipan Mishra,,dddas2024.txt
-6,2024,paper,Weight Decay Optimized Unsupervised Autoencoder Based Anomaly Detection in Uncontrolled Dynamic Structural Health Monitoring,Kang Yang; Zekun Yang; Zhihui Tian; Harsha Vardhan Tetali; Joel B. Harley,,dddas2024.txt
-6,2024,paper,Novel Deep Learning Image Registration Techniques with Application to Microscopy Images of Metal Alloys,Nathan A. Johnston; Nathan Gaw; John Wertz; Bruce Cox; Erik Blasch; Matthew Cherry; Sean O’Rourke; Laura Homa,,dddas2024.txt
-6,2024,paper,A Probabilistic Machine Learning Pipeline Using Topological Descriptors for Real-Time State Estimation of High-Rate Dynamic Systems,Yang Kang Chua; Daniel Coble; Arman Razmarashooli; Steve Paul; Daniel A. Salazar Martinez; Chao Hu; Austin R. J. Downey; Simon Laflamme,,dddas2024.txt
-6,2024,paper,Information Fusion of Ultrasonic Waves and Low-Frequency Vibrations: Leveraging Probabilistic Machine Learning and Stochastic Time Series Models for Structural Awareness,Peiyuan Zhou; Yiming Fan; Fotis Kopsaftopoulos,,dddas2024.txt
-6,2024,paper,Earthen Embankment Monitoring Using LiDAR Data by Randomized Consensus of Topological Data Analysis,Austin R. J. Downey; Jie Wei; A. Q. M. Zohuruzzaman; Paul T. Schrader; Sadik Khan; Jason D. Bakos; Weicong Feng; Erik Blasch; Erika Ardiles-Cruz,,dddas2024.txt
-6,2024,paper,Large Language Models for Explainable Decisions in Dynamic Digital Twins,Nan Zhang; Christian Vergara-Marcillo; Georgios Diamantopoulos; Jingran Shen; Nikos Tziritas; Rami Bahsoon; Georgios Theodoropoulos,,dddas2024.txt
-6,2024,paper,DDDAS Probability Learning for Natural Disaster Change Detection,Weicong Feng; Adarsh Agrawal; Haibin Ling; Erik Blasch; Erika Ardiles-Cruz; Paul T. Schrader; Jie Wei,,dddas2024.txt
-6,2024,paper,Dynamic Data-Driven Digital Twin Testbed for Enhanced First Responder Training and Communication,Alyssa Cassity; Hieu Le; Hernan Santos; Erik Priest; Jian Tao,,dddas2024.txt
-6,2024,paper,A Dynamic Data Driven Agent Based Model for Characterizing the Space Utilization of Asian Elephants in Response to Water Availability,Anjali Purathekandy; Deepak N. Subramani,,dddas2024.txt
-6,2024,paper,Adaptive Multi-stage Sensor Fusion Under Neuro-Symbolic Framework for The Multi-modal Ranging System in Adverse Weather Conditions,Yajie Bao; Peng Cheng; Ping Zhuang; Yunqi Zhang; Zhengyang Fan; Genshe Chen; Erik Blasch; Khanh Pham,,dddas2024.txt
-6,2024,paper,Towards a Dynamic Data Driven AI Regional Weather Forecast Model,Sophia Hamer; Jennifer Sleeman; Milton Halem,,dddas2024.txt
-6,2024,paper,Autonomous Uncrewed Aircraft for Mobile Operations in Severe Weather,John Bird; Eric Frew; Brian Argrow,,dddas2024.txt
-6,2024,paper,Autonomous Planning for Targeted Observation of Severe Weather,Michael Moncton; Himanshu Gupta; Zachary Sunberg; Eric Frew,,dddas2024.txt
-6,2024,paper,Dynamic Data Driven Security Framework for Industrial Control Networks Using Programmable Switches,Reuben Samson Raj; Dong Jin,,dddas2024.txt
-6,2024,paper,Security of RF Sensing and Imaging Systems in the Age of Digital Twins,Lhamo Dorje; Qian Qu; Xiaohua Li; Yu Chen; Erika Ardiles-Cruz,,dddas2024.txt
-6,2024,paper,CCTV-Gun: Benchmarking Handgun Detection in CCTV Images,Zhenghong Li; Srikar Yellapragada; Kevin Bhadresh Doshi; Purva Makarand Mhasakar; Heng Fan; Jie Wei; Erik Blasch; Bin Zhang; Haibin Ling,,dddas2024.txt
-6,2024,paper,D4: Dynamic Data-Driven Discovery of Adversarial Vehicle Maneuvers,Carlos Hernandez; Diego Ortiz Barbosa; Zengxiang Lei; Luis Burbano; Younghee Park; Satish Ukkusuri; Alvaro A. Cardenas,,dddas2024.txt
-6,2024,paper,Data Poisoning: An Overlooked Threat to Power Grid Resilience,Nora Agah; Javad Mohammadi; Alex Aved; David Ferris; Erika Ardiles-Cruz; Philip Morrone,,dddas2024.txt
-6,2024,paper,GAN-Based Approach for Detecting Energy Deception Attacks in CPS,Papa Pene; Weixian Liao; Wei Yu,,dddas2024.txt
-6,2024,paper,Adversarial Attacks and Data-Driven Dynamic Outlier Detection Systems,Tahir Ekin; Laxmi Shaw; Venkata Surya Bellamkonda,,dddas2024.txt
-6,2024,paper,Utilizing Matrix Profile with the DDDAS Framework for Anomaly Detection in Nuclear Security,Miltiadis Alamaniotis,,dddas2024.txt
-6,2024,paper,Development of an Edge Resilient ML Ensemble to Tolerate ICS Adversarial Attacks,Likai Yao; Qinxuan Shi; Zhanglong Yang; Sicong Shao; Salim Hariri,,dddas2024.txt
-6,2024,paper,Data-Driven Early Detection of Infectious Disease Symptoms Using Wearable Sensor Data: A Transformer-Based Unsupervised Approach,Shiyang Sima; Ritika Chaturvedi; Hossein Ghasemkhani; Alok Chaturvedi,,dddas2024.txt
-6,2024,paper,A Spiral-Theoretic Approach for Trustworthy AI/ML in DDDAS,Aspassia Daskalopulu; Alexander Chroneos; Ioannis Goulatis; Lefteri Tsoukalas,,dddas2024.txt
-6,2024,paper,Data-Driven Pixel Control: Challenges and Prospects,Saurabh Farkya; Zachary A. Daniels; Aswin Raghavan; Gooitzen van der Wal; Michael Isnardi; Michael Piacentino; David Zhang,,dddas2024.txt
-6,2024,paper,Dynamic Data-Driven Approach for LEO PNT Selection of Satellites with Poorly Known Ephemerides,Joe Saroufim; Zaher M. Kassas,,dddas2024.txt
-6,2024,paper,"Improving Physics-Based Motion and Physical Parameter Estimations of a Tumbling, Non-cooperative Space Object Through DDDAS",Rabiul Hasan Kabir; Xiaoli Bai,,dddas2024.txt
-6,2024,paper,An Expected KLD Based Censoring Strategy for Target Tracking in Distributed Sensor Networks,David Bordenkircher; Ruixin Niu,,dddas2024.txt
-6,2024,paper,Reliable AI for UAVs Through Control/Perception Co-design,Veera Venkata Ram Murali Krishna Ra Muvva; Kunjan Theodore Joseph; Marilyn Wolf; Santosh Pitla,,dddas2024.txt
-6,2024,paper,Constraint-Aware Diffusion Models for Trajectory Optimization,Anjian Li; Zihan Ding; Adji Bousso Dieng; Ryne Beeson,,dddas2024.txt
-6,2024,paper,Data-Driven Dynamics of Robot Locomotion on Granular Media,Christina Nikiforidou; Balakumar Balachandran,,dddas2024.txt
-6,2024,paper,A Physics-Enhanced Deep Learning Model for Fast Prediction of the Behavior of a Forced Dynamic System,Yufeng Sun; Ou Ma,,dddas2024.txt
-6,2024,paper,Edge-to-Cloud AI-Assisted Augmented Reality DDDAS Framework for Robust and Real-Time Assistance to Operators,Robert Canady; Akhilesh Raj; Bach Tran; Shivakumar Sastry; Aniruddha Gokhale,,dddas2024.txt
-6,2024,paper,CAD Model Guided Semantic Segmentation for Radar Micro-UAV Signature Synthesis Across Different Clutter Environments,Sean Kearney; Sevgi Z. Gurbuz,,dddas2024.txt
-6,2024,paper,Towards Reliable Neural Optimizers: A Permutation Equivariant Neural Approximation for Information Processing Applications,Meiyi Li; Javad Mohammadi,,dddas2024.txt
-6,2024,paper,Fast Topological Data Analysis Features for Nonstationary Time Series,Daniel A. Salazar Martinez; Arman Razmarashooli; Yang Kang Chua; Simon Laflamme; Chao Hu; Paul T. Schrader; Austin R. J. Downey; Jason D. Bakos; Negash Begashaw; Gurcan Comert; Jacob Dodson,,dddas2024.txt
-6,2024,paper,Predictive Modeling of Application Runtime in Dragonfly Systems,Pietro Lodi Rizzini; Xin Wang; Kevin A. Brown; Sourav Medya; Zhiling Lan,,dddas2024.txt
-6,2024,paper,Adaptive Data Driven Network Slicing and Resource Blocks Assignment Using Deep Reinforcement Learning,Abdullah Alsaheal; Brent Langhals; Nurcin Celik,,dddas2024.txt
-6,2024,paper,Explainable Diffusion Model via Schrödinger Bridge in Multimodal Image Translation,Zhengyi Lu; Robert Ewing; Erik Blasch; Jia Li,,dddas2024.txt
-6,2024,paper,Using Mamba for Modeling Dynamical Systems in a Limited Data Scenario,Hunter Quebedeaux; Tarek A. Elgohary,,dddas2024.txt
-6,2024,paper,Application of a State Space Based Neural Network Model for Uncertainty Propagation in Dynamical Systems,Pugazhenthi Sivasankar; Hunter Quebedeaux; Tarek A. Elgohary,,dddas2024.txt
-6,2024,paper,From Positive to Negative: On the Role of Negative Data in Enhancing Generative Models for Engineering Constraint Satisfaction,Lyle Regenwetter; Faez Ahmed,,dddas2024.txt
-6,2024,session,Materials Systems,Miltiadis Alamaniotis,,dddas2024.txt
-6,2024,session,Security Systems I,Na Li,,dddas2024.txt
-6,2024,session,Learning Methods,Molei Tao,,dddas2024.txt
-6,2024,session,Environmental Systems I,Nurcin Celik,,dddas2024.txt
-6,2024,session,Security Systems II,Francesco Restuccia,,dddas2024.txt
-6,2024,session,Tracking Systems,Salim Hariri,,dddas2024.txt
-6,2024,session,Environmental Systems II,Haibin Ling,,dddas2024.txt
-6,2024,session,Aerospace Systems and Geomechanics,Marilyn Wolf,,dddas2024.txt
-6,2024,session,Automation and Robotics,Zachary A. Daniels,,dddas2024.txt
-6,2024,session,AI/DL Techniques,Jie Wei,,dddas2024.txt
-7,2026,talk,Tutorial: Topological Data Analysis: Theory and Applications to Machine Learning; Digital Twins,Paul T. Schrader; Andreas Savakis,,dddas2026.txt
-7,2026,talk,Tutorial: AI for Critical Infrastructure: From Learning to Adaptive and Agentic Systems,Miltiadis Alamaniotis,,dddas2026.txt
-7,2026,keynote,From Aerospace Structures to Hypersonics: The Evolving Role of DDDAS in Aerospace Engineering,Artem Korobenko,,dddas2026.txt
-7,2026,session,Materials Systems I,Frederica Darema,,dddas2026.txt
-7,2026,paper,Data-Driven Framework for Hydroslamming,Christina Nikiforidou; Samuel Lee; Kenneth Kiger; James H. Duncan; Miao Yu; Balakumar Balachandran,Materials Systems I,dddas2026.txt
-7,2026,paper,Damage Classification for 3D Point Cloud Data via 3D Data Analysis and Vision Foundation Model-based 2D Projections,Evan Perez; Kalelo Dukuray; Erika Ardiles-Cruz; Jie Wei,Materials Systems I,dddas2026.txt
-7,2026,paper,Physics-Informed Thermal Field Reconstruction for Melt-Pool Monitoring in Laser Powder Bed Fusion,Petros Spiliopoulos; Sandipan Mishra; Fotis Kopsaftopoulos,Materials Systems I,dddas2026.txt
-7,2026,keynote,Resilience of Critical Infrastructure Systems,Andrew Hong,Materials Systems I,dddas2026.txt
-7,2026,session,Materials Systems II,Miltiadis Alamaniotis,,dddas2026.txt
-7,2026,paper,A Traction Boundary Value Problem Approach to the Self-Sensing Inverse Problem,Saranya Ravva; Levi Li; Tyler Tallman,Materials Systems II,dddas2026.txt
-7,2026,paper,GAMMA: A Physics-Guided Algorithm for Generalized Anisotropic Multi-Modal Analysis of Ultrasonic Guided Waves,Charlie Tran; Michael MacIsaac; Amanda Beck; Woohyun Eum; Ghatu Subhash; Joel B. Harley,Materials Systems II,dddas2026.txt
-7,2026,paper,Vision-Based Sensing of Base and Object Vibration in Additive Manufacturing,Xing Quan Wang; Zixiao Wei; Chinedum E. Okwudire; Grace X. Gu,Materials Systems II,dddas2026.txt
-7,2026,paper,"Integrated Multimodal AI System for Retrieval-Augmented Reasoning, Object Sensing, and Damage Analysis",Kalelo Dukuray; Israel Pina; Evan Perez; Erika Ardiles-Cruz; Jie Wei,Materials Systems II,dddas2026.txt
-7,2026,paper,Time Series Foundation Models and Stochastic Functional Time Series Models for Dynamic Data-Driven Inference under Varying Operating States,Christos V. Stamopoulos; Shinan Huang; Fotis Kopsaftopoulos,Materials Systems II,dddas2026.txt
-7,2026,keynote,A Look at the Stars: Exploiting Non-cooperative LEO Satellites for Navigation,Zaher M. Kassas,Materials Systems II,dddas2026.txt
-7,2026,keynote,Computing Through Uncertainty: From Dynamical Systems to Autonomous Decisions,Puneet Singla,Materials Systems II,dddas2026.txt
-7,2026,session,Environmental Systems,Austin R. J. Downey,,dddas2026.txt
-7,2026,paper,"An AI-Based OSSE Framework to Evaluate Learned Physical Consistency: A Multi-Model Study Using FourCastNet, Aurora, Prithvi WxC, and GraphCast",Yash Diggikar; Milton Halem,Environmental Systems,dddas2026.txt
-7,2026,paper,A Computationally Efficient Adaptive Sampling Framework for Localized TDA of Earthworks in a DDDAS Framework,Mohsen Gol Zardian; A. Q. M. Zohuruzzaman; Weicong Feng; Austin R. J. Downey; Jie Wei; Sadik Khan; Paul T. Schrader; Erik Blasch; Erika Ardiles-Cruz; Jason D. Bakos; Jasim Imran,Environmental Systems,dddas2026.txt
-7,2026,paper,On the Transferability of Agricultural Weed Detection Under Cross-Field Distribution Shift,Nikhilesh Prabhakar; Pranuthi Tenali; Athresh Karanam; Wilfredo Abudeye Fernandez; Shekhar Borah; Erik Blasch; Prabha Sundaravadivel; Sriraam Natarajan,Environmental Systems,dddas2026.txt
-7,2026,session,Space Situational Awareness I,Erik Blasch,,dddas2026.txt
-7,2026,paper,IRIS-EM: A Physics-Consistent Multi-Modal Simulation Framework for Synthetic Battlefield Data Generation,Branndon Jones; Kane Miller; Amir Shirkhodaie; Eric Grigorian; Josh Gaston,Space Situational Awareness I,dddas2026.txt
-7,2026,paper,A Dynamic Data Driven Approach for LEO Satellite Selection-Enabled Ephemeris Generation,Samer Hayek; Sharbel Kozhaya; Joe Saroufim; Zaher M. Kassas,Space Situational Awareness I,dddas2026.txt
-7,2026,paper,"Physics-ML Fusion Algorithm for Predicting Motion of an Unknown, Non-cooperative, and Torque-free Tumbling Space Object under Long-term Occlusion with Experimental Validation",Rabiul Hasan Kabir; Xiaoli Bai,Space Situational Awareness I,dddas2026.txt
-7,2026,session,Space Situational Awareness II,Erik Blasch,,dddas2026.txt
-7,2026,paper,Sensor Sensitivity in Self-Progressive Learning Flight Awareness,Tanay Topac; Fu-Kuo Chang,Space Situational Awareness II,dddas2026.txt
-7,2026,paper,Beyond Attacker-Defender Ratios in Counter-Swarm Defense,Diego Ortiz Barbosa; Eya Badal Abdisho; Oliver Chang; Luis Burbano; Zengxiang Lei; Eunhan Ka; Satish Ukkusuri; Leilani H. Gilpin; Alvaro A. Cardenas,Space Situational Awareness II,dddas2026.txt
-7,2026,paper,Simulation-Augmented Curriculum Hierarchical Reinforcement Learning for UAV Navigation: A DDDAS-Oriented Architecture,Adebayo Braimah; Garrett Katz; Simon Khan; Erik Blasch; Jian Li,Space Situational Awareness II,dddas2026.txt
-7,2026,paper,Topological Data Analysis for Trust and Reputation Assessment in UAV Swarm Behavior,Ryan J. Dorestal; Thomas Maher; Paul T. Schrader,Space Situational Awareness II,dddas2026.txt
-7,2026,session,Foundational Methods I,Dimitris N. Metaxas,,dddas2026.txt
-7,2026,paper,Complexity Bounds and Approaches to Learning Projected Gradient Descent Solver Iterates,Anjian Li; Ryne Beeson,Foundational Methods I,dddas2026.txt
-7,2026,paper,Semantic Heterogeneous-Agent Reinforcement Learning Systems,Mohammad Abdi; Francesca Meneghello; Nathaniel D. Bastian; Francesco Restuccia,Foundational Methods I,dddas2026.txt
-7,2026,paper,Bayesian Evidence Accumulation for Graph-Based Learning in Dynamic Data-Driven Applications Systems,Moises Ponce; Sarah Harkins Dayton; Ioannis Schizas; Vasileios Maroulas,Foundational Methods I,dddas2026.txt
-7,2026,paper,The Blind-Spot Problem in Nonstationary Gaussian Bandits: Monitoring versus Discovery,Michael N. Katehakis; Sheldon M. Ross,Foundational Methods I,dddas2026.txt
-7,2026,paper,SPRAP: Speculative Parallel Boundary Matrix Reduction for Persistent Homology on FPGAs,Jack Bonfiglio; Paul T. Schrader; Erik Blasch; Francesco Restuccia,Foundational Methods I,dddas2026.txt
-7,2026,session,Digital Twins Systems,Frederica Darema,,dddas2026.txt
-7,2026,paper,PortTwin: An AI-Based Dynamic Digital Twin for Predictive Safety and Operational Resilience in Container Ports,Gaurav Sharma; Milton Halem; Yaacov Yesha,Digital Twins Systems,dddas2026.txt
-7,2026,paper,Lightweight Digital Twins for Space Systems,Josue Luna Olague; Andres Enriquez Fernandez; Luis Rodolfo Garcia Carrillo; Erik Blasch; John Bird; Angel Flores-Abad,Digital Twins Systems,dddas2026.txt
-7,2026,paper,Deep Learning-based Surrogate Model of a Space Robotic System for Instant Prediction of Dynamic Behavior,Omar Al-Thehabey; Waite Wiseman,Digital Twins Systems,dddas2026.txt
-7,2026,session,Security-Reliability Systems,Erik Blasch,,dddas2026.txt
-7,2026,paper,Manifold-Constrained Anomaly Detection in Streaming Poisson Sensor Data: A DDDAS Framework for Mobile Radiological Search,Derian Mowen; Miltiadis Alamaniotis,Security-Reliability Systems,dddas2026.txt
-7,2026,paper,Event-Based Learning Methodology (EBLM): A Dynamic Data-Driven Application Systems Framework for Human-AI Workflow Assistance,Abdullah Alsaheal; Nurcin Celik,Security-Reliability Systems,dddas2026.txt
-7,2026,paper,A Dynamic Data-Driven Framework for Continuous Authorization in HPC Workflows,Abhimanyu Chawla; Mahmoud Abdelgawad; Indrakshi Ray,Security-Reliability Systems,dddas2026.txt
-7,2026,paper,Dynamic Data-Driven Cyber Defense for Industrial Control Systems Using P4-Based Cross-Layer Telemetry,Haden Fowler; Reuben Samson Raj; Dong Jin,Security-Reliability Systems,dddas2026.txt
-7,2026,paper,Optimizing Age of Information and Reconstruction Error for Asymmetric Broadcast Networks via Probabilistic Preemption,Kareem Olama; Sunjung Kang; Christopher G. Brinton,Security-Reliability Systems,dddas2026.txt
-7,2026,paper,Reliable Fusion of Conflicting Experts,Pranuthi Tenali; Sahil Sidheekh; Saurabh Mathur; Vijayalakshmi Saravanan; Erik Blasch; Kristian Kersting; Sriraam Natarajan,Security-Reliability Systems,dddas2026.txt
-7,2026,keynote,An Update on Quantum-Centric Supercomputing,Seetharami Seelam,Security-Reliability Systems,dddas2026.txt
-7,2026,keynote,Decision Dynamics for Agents in Contested Spaces with Real-Time Sensing of Evolving Interaction,Naomi Ehrich Leonard,Security-Reliability Systems,dddas2026.txt
-7,2026,session,"Power Systems, Infrastructure Security",Alok Chaturvedi,,dddas2026.txt
-7,2026,paper,Evaluating Grid Resilience in the Era of Ever-Increasing Data Centers,Yuhan Du; Jake Robbennolt; Erika Ardiles-Cruz; Javad Mohammadi,"Power Systems, Infrastructure Security",dddas2026.txt
-7,2026,paper,Analytical Bounds for Resilient Shared Autonomous Electric Vehicle Fleet Planning: Bridging Passenger Service Quality and Vehicle-to-Grid Optimization,Jake Robbennolt; Stephen D. Boyles; Javad Mohammadi,"Power Systems, Infrastructure Security",dddas2026.txt
-7,2026,paper,Turning Voltage Sensitivity into Safe Action: Reweighted Offline Volt/VAR Control from Routine Logs,Jingyi Yuan; Hamad Alduaij; Yang Weng,"Power Systems, Infrastructure Security",dddas2026.txt
-7,2026,paper,Proof-of-ENF: Physical Attestation for Sybil-Resistant Consensus in Lightweight IoT Blockchains,Mohsen Hatami; Hozefa Lakadawala; Jordan Madden; Xiaohua Li; Erika Ardiles-Cruz; Erik Blasch; Yu Chen,"Power Systems, Infrastructure Security",dddas2026.txt
-7,2026,session,Computer Vision Systems,Dimitris N. Metaxas,,dddas2026.txt
-7,2026,paper,A Data-Driven Approach for Optical Reference-Guided Optimization of Millimeter-Wave Imaging,Lhamo Dorje; Jordan Madden; Soamar Homsi; Yu Chen; Xiaohua Li,Computer Vision Systems,dddas2026.txt
-7,2026,paper,pointRender: A Pointcloud-Friendly Render for View-based Point Cloud Classification,Weicong Feng; Jie Wei; Erika Ardiles-Cruz,Computer Vision Systems,dddas2026.txt
-7,2026,session,Health Systems,Erik Blasch,,dddas2026.txt
-7,2026,paper,DDDAS Architecture for Non-Classical Decision Dynamics,Alok Chaturvedi; Qinqin Zhou; Ritika Chaturvedi; Shiyang Sima,Health Systems,dddas2026.txt
-7,2026,paper,Dynamic Structural Causal Modeling for Sleep,Ranveer Singh; Saurabh Mathur; Pranuthi Tenali; Arun Badi; Sriraam Natarajan,Health Systems,dddas2026.txt
-7,2026,session,Foundational Methods II,,,dddas2026.txt
-7,2026,paper,A Systematic Evaluation of Adversarial Robustness in Semantic Communication,Jordan Madden; Lhamo Dorje; Yu Chen; Xiaohua Li,Foundational Methods II,dddas2026.txt
-7,2026,paper,Polynomial Chaos Expansion Based Nonlinear Filtering of Stochastic Processes,David Bordenkircher; Ruixin Niu,Foundational Methods II,dddas2026.txt
-7,2026,paper,Radar-based Multi-Task Learning of Physical Characteristics to Establish New UAV Prototypes,Sean Kearney; Sevgi Z. Gurbuz,Foundational Methods II,dddas2026.txt
-7,2026,paper,Machine Learning Accelerated Uncertainty Quantification in Astrodynamics using Structured State Space Sequence Models,Hunter Quebedeaux; Tarek A. Elgohary,Foundational Methods II,dddas2026.txt
-7,2026,paper,Use of Information Filter to Bolster Non-Exquisite Sensing Capacity,Jackson Artis; Gregory Falco,Foundational Methods II,dddas2026.txt
+edition,year,kind,title,people,session,track,programme
+3,2017,paper,"DDDAMS-Based Border Surveillance and Crowd Control via Aerostats, UAVs, and Ground Sensors",Seunghan Lee; Sara Minaeian; Yifei Yuan; Jian Liu; Young-Jun Son,,,dddas2017b.txt
+3,2017,paper,Resilient Dynamic Data Driven Application Systems as a Service (rDaaS): A Design Overview,Salim Hariri; Cihan Tunc; Youakim Badr,,,dddas2017b.txt
+3,2017,paper,Pulsar: Enabling Dynamic Data-Driven IoT Applications,Eduard Gibert Renart; Daniel Balouek-Thomert; Manish Parashar,,,dddas2017b.txt
+3,2017,paper,High Performance Machine Learning (HPML) Framework to Support DDDAS Decision Support Systems: Design Overview,Gregory Ditzler; Salim Hariri; Ali Akoglu,,,dddas2017b.txt
+3,2017,paper,Cybersecurity Policies and Their Impact on Dynamic Data Driven Application Systems,Conrad S. Tucker; Mathew Burrows; Kevin Lesniak; Samuel Klein,,,dddas2017b.txt
+4,2020,keynote,Revisiting the Top Ten Ways that DDDAS Can Save the World,Sangtae Kim,,,dddas2020.txt
+4,2020,keynote,New Observing Strategies for NASA Science,Michael S. Seablom,,,dddas2020.txt
+4,2020,keynote,Predictive Digital Twins: Where Dynamic Data-Driven Learning Meets Physics-Based Modeling,Karen Willcox,,,dddas2020.txt
+4,2020,keynote,Using Dynamic Data Driven Cyberinfrastructure for Next Generation Disaster Intelligence,Ilkay Altintas,,,dddas2020.txt
+4,2020,keynote,Intelligent Contingency Management for Urban Air Mobility,Irene M. Gregory,,,dddas2020.txt
+4,2020,paper,Predictive Digital Twins: Where Dynamic Data-Driven Learning Meets Physics-Based Modeling,Michael G. Kapteyn; Karen Willcox,,,dddas2020.txt
+4,2020,paper,Dynamic Data-Driven Application Systems for NASA’s Science Mission Directorate,Michael S. Seablom; Florence W. Tan; Jacqueline J. LeMoigne,,,dddas2020.txt
+4,2020,paper,Revisiting the Top Ten Ways that DDDAS Can Save the World with an Update in the BioInfoSciences Area and on the Energy Bridge,Shiyan Wang; Sangtae Kim,,,dddas2020.txt
+4,2020,paper,Using Dynamic Data Driven Cyberinfrastructure for Next Generation Disaster Intelligence,Ilkay Altintas,,,dddas2020.txt
+4,2020,paper,Intelligent Contingency Management for Urban Air Mobility,Irene M. Gregory; Newton H. Campbell; Natasha A. Neogi; Jon B. Holbrook; Jared A. Grauer; Barton J. Bacon; Patrick C. Murphy; Daniel D. Moerder; Benjamin M. Simmons; Michael J. Acheson; Thomas C. Britton; Jacob W. Cook,,,dddas2020.txt
+4,2020,paper,A Dynamic Data Driven Applications Systems (DDDAS)-Based Digital Twin IoT Framework,Sarah Malik; Rakeen Rouf; Krzysztof Mazur; Antonios Kontsos,,,dddas2020.txt
+4,2020,paper,A Hardware Testbed for Dynamic Data-Driven Aerospace Digital Twins,Stefanie J. Salinger; Michael G. Kapteyn; Cory Kays; Jacob V. R. Pretorius; Karen Willcox,,,dddas2020.txt
+4,2020,paper,A DDDAS Protocol for Real-Time Large-Scale UAS Flight Coordination,David Sacharny; Thomas C. Henderson; Ejay Guo,,,dddas2020.txt
+4,2020,paper,Data-Driven State Awareness for Fly-by-Feel Aerial Vehicles via Adaptive Time Series and Gaussian Process Regression Models,Shabbir Ahmed; Ahmad Amer; Carlos A. Varela; Fotis Kopsaftopoulos,,,dddas2020.txt
+4,2020,paper,"Integrated Planning, Decision-Making, and Weather Modeling for UAS Navigating Complex Weather",John Bird; Katherine Glasheen; Eric Frew,,,dddas2020.txt
+4,2020,paper,Microgrid Operational Planning Using Deviation Clustering Within a DDDAS Framework,Joshua Darville; Nurcin Celik,,,dddas2020.txt
+4,2020,paper,Dynamic Data-Driven Self-healing Application for Phasor Measurement Unit Networks,Yanfeng Qu; Xin Liu; Jiaqi Yan; Dong Jin,,,dddas2020.txt
+4,2020,paper,Interpretable Deep Attention Model for Multivariate Time Series Prediction in Building Energy Systems,Tryambak Gangopadhyay; Sin Yong Tan; Zhanhong Jiang; Soumik Sarkar,,,dddas2020.txt
+4,2020,paper,Overcoming Stealthy Adversarial Attacks on Power Grid Load Predictions Through Dynamic Data Repair,Xingyu Zhou; Robert Canady; Yi Li; Xenofon Koutsoukos; Aniruddha Gokhale,,,dddas2020.txt
+4,2020,paper,Uncertainty Analysis of Self-healed Composites with Machine Learning as Part of DDDAS,Sameer B. Mulani; Samit Roy; Bodiuzzaman Jony,,,dddas2020.txt
+4,2020,paper,Active Search Methods to Predict Material Failure Under Intermittent Loading in the Serebrinksy-Ortiz Fatigue Model,Stephen Guth; Themistoklis Sapis,,,dddas2020.txt
+4,2020,paper,Dynamic Data-Driven Distribution Tracking of Nanoparticle Morphology,Chiwoo Park; Yu Ding,,,dddas2020.txt
+4,2020,paper,Machine Learning Algorithms for Improved Thermospheric Density Modeling,Herbert Turner; Maggie Zhang; David Gondelach; Richard Linares,,,dddas2020.txt
+4,2020,paper,Dynamic Transfer Learning from Physics-Based Simulated SAR Imagery for Automatic Target Recognition,Ali Ahmadibeni; Branndon Jones; Damiyelle Smith; Amir Shirkhodaie,,,dddas2020.txt
+4,2020,paper,Uncertainty Estimation for Semantic Segmentation of Hyperspectral Imagery,Aneesh Rangnekar; Emmett Ientilucci; Christopher Kanan; Matthew J. Hoffman,,,dddas2020.txt
+4,2020,paper,Spectral Super Resolution with DCT Decomposition and Deep Residual Learning,Raghunath Sai Puttagunta; Renlong Hang; Zhu Li; Shuvra S. Bhattacharyya; George York,,,dddas2020.txt
+4,2020,paper,Active Scene Classification via Dynamically Learning Prototypical Views,Zachary A. Daniels; Dimitris N. Metaxas,,,dddas2020.txt
+4,2020,paper,Informative Ensemble Kalman Learning for Neural Structure,Margaret Trautner; Gabriel Margolis; Sai Ravela,,,dddas2020.txt
+4,2020,paper,Reachability Analysis Based Tracking: Applications to Non-cooperative Space Object Tracking,Zach Hall; Puneet Singla,,,dddas2020.txt
+4,2020,paper,Sparse Regression and Adaptive Feature Generation for the Discovery of Dynamical Systems,Chinmay S. Kulkarni; Abhinav Gupta; Pierre F. J. Lermusiaux,,,dddas2020.txt
+4,2020,paper,Improving Prediction Confidence in Learning-Enabled Autonomous Systems,Dimitrios Boursinos; Xenofon Koutsoukos,,,dddas2020.txt
+4,2020,paper,Physics-Based SAR Modeling and Simulation for Large-Scale Data Generation of Multi-platform Vehicles for Deep Learning-Based ATR,Branndon Jones; Ali Ahmadibeni; Maxine Beard; Amir Shirkhodaie,,,dddas2020.txt
+4,2020,paper,Towards Provably Correct Probabilistic Flight Systems,Elkin Cruz-Camacho; Saswata Paul; Fotis Kopsaftopoulos; Carlos A. Varela,,,dddas2020.txt
+4,2020,paper,Dynamic Data-Driven Formal Progress Envelopes for Distributed Algorithms,Saswata Paul; Fotis Kopsaftopoulos; Stacy Patterson; Carlos A. Varela,,,dddas2020.txt
+4,2020,paper,Dynamic Sensor Processing for Securing Unmanned Vehicles,Raul Quinonez; Luis Salazar; Jairo Giraldo; Alvaro A. Cardenas,,,dddas2020.txt
+4,2020,paper,A Scalable Mixture Model Based Defense Against Data Poisoning Attacks on Classifiers,Xi Li; David J. Miller; Zhen Xiang; George Kesidis,,,dddas2020.txt
+4,2020,paper,Resilient Machine Learning (rML) Ensemble Against Adversarial Machine Learning Attacks,Likai Yao; Cihan Tunc; Pratik Satam; Salim Hariri,,,dddas2020.txt
+4,2020,paper,Data-Based Defense-in-Depth of Critical Systems,Styliani Pantopoulou; Pola Lydia Lagari; Clive H. Townsend; Lefteri Tsoukalas,,,dddas2020.txt
+4,2020,paper,Physics-Driven Machine Learning for Time-Optimal Path Planning in Stochastic Dynamic Flows,Rohit Chowdhury; Deepak N. Subramani,,,dddas2020.txt
+4,2020,paper,Discovering Laws from Observations: A Data-Driven Approach,Chenzhong Yin; Gaurav Gupta; Paul Bogdan,,,dddas2020.txt
+4,2020,paper,An On-Demand Weather Avoidance System for Small Aircraft Flight Path Routing,Eric Lyons; David Westbrook; Andrew Grote; George Papadimitriou; Komal Thareja; Cong Wang; Michael Zink; Ewa Deelman; Anirban Mandal; Paul Ruth,,,dddas2020.txt
+4,2020,paper,"Dynamic, Data-Driven Hyperspectral Image Classification on Resource-Constrained Platforms",Lei Pan; Rijun Liao; Zhu Li; Shuvra S. Bhattacharyya,,,dddas2020.txt
+4,2020,paper,Semi-supervised Visual Tracking Based on Variational Siamese Network,Liang Xu; Ruixin Niu,,,dddas2020.txt
+4,2020,paper,Occlusion Detection for Dynamic Adaptation,Zachary Mulhollan; Aneesh Rangnekar; Anthony Vodacek; Matthew J. Hoffman,,,dddas2020.txt
+4,2020,paper,PNEUMON: A DDDAS Framework to Detect Fatigue and Dyspnea in COPD,Varun Kanal; Andrew Miller; Diego Vester; Jackson Liller; Maria Kyrarini; Glenn Wylie; Michael J. Falvo; Fillia Makedon,,,dddas2020.txt
+4,2020,panel,Impact of DDDAS/InfoSymbiotics in the Industrial Sector,Daniel Abramovitch; Sandeep Gogineni; Cory Kays; Chung-Sheng Li; Jose Moreira; Chitra Sivanandam; Nurali Virani,,,dddas2020.txt
+4,2020,panel,AI/ML Applications for Aerospace and Defense,Kishore K. Reddy; Amit Surana; Paul Kodzwa; Shane Zable; Richard LaRowe; Eric Brewer; Steven Burd,,,dddas2020.txt
+4,2020,panel,Future Direction of DDDAS/InfoSymbiotics and Collaborations with Related Initiatives,Erik Blasch; Robert Bohn; Jahla Gato; Edward McLarney; Jasmin Ratchford; Sonia Sachs,,,dddas2020.txt
+5,2022,keynote,DDDAS for Systems Analytics in Applied Mechanics,Yuri Bazilevs,,,dddas2022.txt
+5,2022,keynote,Computing for Emerging Aerospace Autonomous Vehicles,Sertac Karaman,,,dddas2022.txt
+5,2022,keynote,From Genomics to Therapeutics: Single-Cell Dissection and Manipulation of Disease Circuitry,Manolis Kellis,,,dddas2022.txt
+5,2022,keynote,Data Augmentation to Improve Adversarial Robustness of AI-Based Network Security Monitoring,Nathaniel D. Bastian,,,dddas2022.txt
+5,2022,keynote,Improving Predictive Models for Environmental Monitoring using Distributed Spacecraft Autonomy,Sreeja Nag,,,dddas2022.txt
+5,2022,keynote,Towards Continual Unsupervised Data Driven Adaptive Learning,Andreas Savakis,,,dddas2022.txt
+5,2022,panel,Panel on Wildfires,Frederica Darema (moderator); Sreeja Nag (moderator); Ilkay Altintas; Jan Coen; Fatemeh Afghah; Milton Halem; Thomas Huang; Mrinal Kumar; Kamran Mohseni,,,dddas2022.txt
+5,2022,panel,Seismic and Nuclear Explosion Monitoring Panel,Eli Baker; Karianne Bergen; Abdullah Mueen; Delaine Reiter; William Rodi; Jesse Williams,,,dddas2022.txt
+5,2022,paper,Generalized Multifidelity Active Learning for Gaussian-process-based Reliability Analysis,Anirban Chaudhuri; Karen Willcox,,,dddas2022.txt
+5,2022,paper,Essential Properties of a Multimodal Hypersonic Object Detection and Tracking System,Zachary Mulhollan; Marco Gamarra; Anthony Vodacek; Matthew J. Hoffman,,,dddas2022.txt
+5,2022,paper,Dynamic Airspace Control via Spatial Network Morphing,David Sacharny; Thomas C. Henderson; Nicola Wernecke,,,dddas2022.txt
+5,2022,paper,On Formal Verification of Data-Driven Flight Awareness: Leveraging the Cramér-Rao Lower Bound of Stochastic Functional Time Series Models,Peiyuan Zhou; Saswata Paul; Airin Dutta; Carlos A. Varela; Fotis Kopsaftopoulos,,,dddas2022.txt
+5,2022,paper,Coupled Sensor Configuration and Path-Planning in a Multimodal Threat Field,Chase L. St. Laurent; Raghvendra V. Cowlagi,,,dddas2022.txt
+5,2022,paper,Geometric Solution to Probabilistic Admissible Region Based Track Initialization,Utkarsh Ranjan Mishra; Weston Faber; Suman Chakravorty; Islam Hussein; Benjamin Sunderland; Siamak Hesar,,,dddas2022.txt
+5,2022,paper,Radar Cross-Section Modeling of Space Debris,Justin K. A. Henry; Ram M. Narayanan; Puneet Singla,,,dddas2022.txt
+5,2022,paper,High-Resolution Imaging Satellite Constellation,Xiaohua Li; Lhamo Dorje; Yezhan Wang; Yu Chen; Erika Ardiles-Cruz,,,dddas2022.txt
+5,2022,paper,Reachability Analysis to Track Non-cooperative Satellite in Cislunar Regime,David Schwab; Roshan Eapen; Puneet Singla,,,dddas2022.txt
+5,2022,paper,"Physics-Aware Machine Learning for Dynamic, Data-Driven Radar Target Recognition",Sevgi Z. Gurbuz,,,dddas2022.txt
+5,2022,paper,DDDAS for Optimized Design and Management of 5G and Beyond 5G (6G) Networks,Nurcin Celik; Frederica Darema; Temitope Runsewe; Walid Saad; Abdurrahman Yavuz,,,dddas2022.txt
+5,2022,paper,DDDAS-Based Learning for Edge Computing at 5G and Beyond 5G,Temitope Runsewe; Abdurrahman Yavuz; Nurcin Celik; Walid Saad,,,dddas2022.txt
+5,2022,paper,Monitoring and Secure Communications for Small Modular Reactors,Maria Pantopoulou; Styliani Pantopoulou; Madeleine Roberts; Derek Kultgen; Lefteri Tsoukalas; Alexander Heifetz,,,dddas2022.txt
+5,2022,paper,Data Augmentation of High-Rate Dynamic Testing via a Physics-Informed GAN Approach,Celso T. do Cabo; Mark Todisco; Zhu Mao,,,dddas2022.txt
+5,2022,paper,Unsupervised Wave Physics-Informed Representation Learning for Guided Wavefield Reconstruction,Joel B. Harley; Benjamin Haeffele; Harsha Vardhan Tetali,,,dddas2022.txt
+5,2022,paper,Passive Radio Frequency-Based 3D Indoor Positioning System via Ensemble Learning,Liangqi Yuan; Houlin Chen; Robert Ewing; Jia Li,,,dddas2022.txt
+5,2022,paper,Deep Learning Approach for Data and Computing Efficient Situational Assessment and Awareness in Human Assistance and Disaster Response and Battlefield Damage Assessment Applications,Jie Wei; Weicong Feng; Erik Blasch; Philip Morrone; Erika Ardiles-Cruz; Alex Aved,,,dddas2022.txt
+5,2022,paper,SpecAL: Towards Active Learning for Semantic Segmentation of Hyperspectral Imagery,Aneesh Rangnekar; Emmett Ientilucci; Christopher Kanan; Matthew J. Hoffman,,,dddas2022.txt
+5,2022,paper,"Multimodal IR and RF Based Sensor System for Real-Time Human Target Detection, Identification, and Geolocation",Peng Cheng; Xinping Lin; Yunqi Zhang; Erik Blasch; Genshe Chen,,,dddas2022.txt
+5,2022,paper,Learning Interacting Dynamic Systems with Neural Ordinary Differential Equations,Song Wen; Hao Wang; Dimitris N. Metaxas,,,dddas2022.txt
+5,2022,paper,Relational Active Feature Elicitation for DDDAS,Nandini Ramanan; Phillip Odom; Erik Blasch; Kristian Kersting; Sriraam Natarajan,,,dddas2022.txt
+5,2022,paper,Explainable Human-in-the-Loop Dynamic Data-Driven Digital Twins,Nan Zhang; Rami Bahsoon; Nikos Tziritas; Georgios Theodoropoulos,,,dddas2022.txt
+5,2022,paper,Transmission Censoring and Information Fusion for Communication-Efficient Distributed Nonlinear Filtering,Ruixin Niu,,,dddas2022.txt
+5,2022,paper,Distributed Estimation of the Pelagic Scattering Layer Using a Buoyancy Controlled Robotic System,Cong Wei; Derek A. Paley,,,dddas2022.txt
+5,2022,paper,Towards a Data-Driven Bilinear Koopman Operator for Controlled Nonlinear Systems and Sensitivity Analysis,Damien Guého; Puneet Singla,,,dddas2022.txt
+5,2022,paper,Tracking Dynamic Gaussian Density with a Theoretically Optimal Sliding Window Approach,Yinsong Wang; Yu Ding; Shahin Shahrampour,,,dddas2022.txt
+5,2022,paper,Dynamic Data-Driven Digital Twins for Blockchain Systems,Georgios Diamantopoulos; Nikos Tziritas; Rami Bahsoon; Georgios Theodoropoulos,,,dddas2022.txt
+5,2022,paper,Adversarial Forecasting Through Adversarial Risk Analysis Within a DDDAS Framework,Tahir Ekin; Roi Naveiro; Jose Manuel Camacho Rodriguez,,,dddas2022.txt
+5,2022,paper,Power Grid Resilience: Data Gaps for Data-Driven Disruption Analysis,Maureen S. Golan; Javad Mohammadi; Erika Ardiles-Cruz; David Ferris; Philip Morrone,,,dddas2022.txt
+5,2022,paper,Attack-Resilient Cyber-Physical System State Estimation for Smart Grid Digital Twin Design,M. Rana; S. Shetty; Alex Aved; Erika Ardiles-Cruz; David Ferris; Philip Morrone,,,dddas2022.txt
+5,2022,paper,Applying DDDAS Principles for Realizing Optimized and Robust Deep Learning Models at the Edge,Robert Canady; Xingyu Zhou; Yogesh Barve; Daniel Balasubramanian; Aniruddha Gokhale,,,dddas2022.txt
+5,2022,paper,DDDAS for Systems Analytics in Applied Mechanics,Artem Korobenko; S. Niu; X. Deng; E. Zhang; V. Srivastava; Yuri Bazilevs,,,dddas2022.txt
+5,2022,paper,Towards Continual Unsupervised Data Driven Adaptive Learning,Andreas Savakis,,,dddas2022.txt
+5,2022,paper,Using Dynamic Data Driven Cyberinfrastructure for Next Generation Disaster Intelligence,Ilkay Altintas,,,dddas2022.txt
+5,2022,paper,Autonomous Unmanned Aerial Vehicle Systems in Wildfire Detection and Management-Challenges and Opportunities,Fatemeh Afghah,,,dddas2022.txt
+5,2022,paper,Role of Autonomous Unmanned Aerial Systems in Prescribed Burn Projects,Mrinal Kumar; Roger Williams; Amit Sanyal,,,dddas2022.txt
+5,2022,paper,"Towards a Dynamic Data Driven Wildfire Digital Twin (WDT): Impacts on Deforestation, Air Quality and Cardiopulmonary Disease",Milton Halem; A. K. Kochanski; J. Mandel; Jennifer Sleeman; B. Demoz; A. Bargteil; S. Patil; S. Shivadekar; A. Iorga; J. Dorband; J. Mackinnon; S. Chiao; Z. Yang; Yaacov Yesha; J. Sorkin; E. Kalnay; S. Safa; C. Da,,,dddas2022.txt
+5,2022,paper,An Earth System Digital Twin for Air Quality Analysis,Thomas Huang; Sina Hasheminassab; Olga Kalashnikova; Kyo Lee; Joe Roberts,,,dddas2022.txt
+5,2022,paper,Dynamic Data-Driven Downscaling to Quantify Extreme Rainfall and Flood Loss Risk,Anamitra Saha; Joaquin Salas; Sai Ravela,,,dddas2022.txt
+5,2022,session,Aerospace Systems I,Frederica Darema,,,dddas2022.txt
+5,2022,session,Aerospace Systems II,Artem Korobenko,,,dddas2022.txt
+5,2022,session,Space Systems,Carlos A. Varela,,,dddas2022.txt
+5,2022,session,Network Systems,Nurcin Celik,,,dddas2022.txt
+5,2022,session,Systems Support Methods,Alex Aved,,,dddas2022.txt
+5,2022,session,Deep Learning I and II,Luda Werbos,,,dddas2022.txt
+5,2022,session,Tracking,Dimitris N. Metaxas,,,dddas2022.txt
+5,2022,session,Security; Distributed Systems,Alex Aved,,,dddas2022.txt
+6,2024,talk,Tutorial: Adversarial Learning: Secure and Robust,George Kesidis; David J. Miller,,,dddas2024.txt
+6,2024,talk,Tutorial: Federated Learning,Panos Markopoulos,,,dddas2024.txt
+6,2024,talk,Tutorial: Predictive Digital Twins: From Design to Deployment,Michael G. Kapteyn; Anirban Chaudhuri; Sebastian Henao-Garcia; Karen Willcox,,,dddas2024.txt
+6,2024,keynote,Updating the Top Ten Ways that DDDAS Can Save the World: An Update from the World of Drug Discovery,Sangtae Kim,,,dddas2024.txt
+6,2024,keynote,Two Foundational Wireless Technologies Born from Dynamic Data Driven Applications and Systems,Theodore S. Rappaport,,,dddas2024.txt
+6,2024,keynote,AI and Beyond from the Technology Point of View,Chris White,,,dddas2024.txt
+6,2024,panel,"S&T Advances through DDDAS, Reliable AI, and Digital Twins Approaches",Erik Blasch (moderator); Na Li; Walid Saad; Brett Savoie; Molei Tao; Vahid Tarokh; Chris White,,,dddas2024.txt
+6,2024,keynote,Learning Dynamics with Language Models and Physics,Michael W. Mahoney,,,dddas2024.txt
+6,2024,keynote,Mathematical and Computational Foundations for Predictive Digital Twins at Scale,Karen Willcox,,,dddas2024.txt
+6,2024,paper,Online Fault Detection for Metal Additive Manufacturing with Data-Driven Time Series Models,Alvin Chen; Fotis Kopsaftopoulos; Sandipan Mishra,,,dddas2024.txt
+6,2024,paper,Weight Decay Optimized Unsupervised Autoencoder Based Anomaly Detection in Uncontrolled Dynamic Structural Health Monitoring,Kang Yang; Zekun Yang; Zhihui Tian; Harsha Vardhan Tetali; Joel B. Harley,,,dddas2024.txt
+6,2024,paper,Novel Deep Learning Image Registration Techniques with Application to Microscopy Images of Metal Alloys,Nathan A. Johnston; Nathan Gaw; John Wertz; Bruce Cox; Erik Blasch; Matthew Cherry; Sean O’Rourke; Laura Homa,,,dddas2024.txt
+6,2024,paper,A Probabilistic Machine Learning Pipeline Using Topological Descriptors for Real-Time State Estimation of High-Rate Dynamic Systems,Yang Kang Chua; Daniel Coble; Arman Razmarashooli; Steve Paul; Daniel A. Salazar Martinez; Chao Hu; Austin R. J. Downey; Simon Laflamme,,,dddas2024.txt
+6,2024,paper,Information Fusion of Ultrasonic Waves and Low-Frequency Vibrations: Leveraging Probabilistic Machine Learning and Stochastic Time Series Models for Structural Awareness,Peiyuan Zhou; Yiming Fan; Fotis Kopsaftopoulos,,,dddas2024.txt
+6,2024,paper,Earthen Embankment Monitoring Using LiDAR Data by Randomized Consensus of Topological Data Analysis,Austin R. J. Downey; Jie Wei; A. Q. M. Zohuruzzaman; Paul T. Schrader; Sadik Khan; Jason D. Bakos; Weicong Feng; Erik Blasch; Erika Ardiles-Cruz,,,dddas2024.txt
+6,2024,paper,Large Language Models for Explainable Decisions in Dynamic Digital Twins,Nan Zhang; Christian Vergara-Marcillo; Georgios Diamantopoulos; Jingran Shen; Nikos Tziritas; Rami Bahsoon; Georgios Theodoropoulos,,,dddas2024.txt
+6,2024,paper,DDDAS Probability Learning for Natural Disaster Change Detection,Weicong Feng; Adarsh Agrawal; Haibin Ling; Erik Blasch; Erika Ardiles-Cruz; Paul T. Schrader; Jie Wei,,,dddas2024.txt
+6,2024,paper,Dynamic Data-Driven Digital Twin Testbed for Enhanced First Responder Training and Communication,Alyssa Cassity; Hieu Le; Hernan Santos; Erik Priest; Jian Tao,,,dddas2024.txt
+6,2024,paper,A Dynamic Data Driven Agent Based Model for Characterizing the Space Utilization of Asian Elephants in Response to Water Availability,Anjali Purathekandy; Deepak N. Subramani,,,dddas2024.txt
+6,2024,paper,Adaptive Multi-stage Sensor Fusion Under Neuro-Symbolic Framework for The Multi-modal Ranging System in Adverse Weather Conditions,Yajie Bao; Peng Cheng; Ping Zhuang; Yunqi Zhang; Zhengyang Fan; Genshe Chen; Erik Blasch; Khanh Pham,,,dddas2024.txt
+6,2024,paper,Towards a Dynamic Data Driven AI Regional Weather Forecast Model,Sophia Hamer; Jennifer Sleeman; Milton Halem,,,dddas2024.txt
+6,2024,paper,Autonomous Uncrewed Aircraft for Mobile Operations in Severe Weather,John Bird; Eric Frew; Brian Argrow,,,dddas2024.txt
+6,2024,paper,Autonomous Planning for Targeted Observation of Severe Weather,Michael Moncton; Himanshu Gupta; Zachary Sunberg; Eric Frew,,,dddas2024.txt
+6,2024,paper,Dynamic Data Driven Security Framework for Industrial Control Networks Using Programmable Switches,Reuben Samson Raj; Dong Jin,,,dddas2024.txt
+6,2024,paper,Security of RF Sensing and Imaging Systems in the Age of Digital Twins,Lhamo Dorje; Qian Qu; Xiaohua Li; Yu Chen; Erika Ardiles-Cruz,,,dddas2024.txt
+6,2024,paper,CCTV-Gun: Benchmarking Handgun Detection in CCTV Images,Zhenghong Li; Srikar Yellapragada; Kevin Bhadresh Doshi; Purva Makarand Mhasakar; Heng Fan; Jie Wei; Erik Blasch; Bin Zhang; Haibin Ling,,,dddas2024.txt
+6,2024,paper,D4: Dynamic Data-Driven Discovery of Adversarial Vehicle Maneuvers,Carlos Hernandez; Diego Ortiz Barbosa; Zengxiang Lei; Luis Burbano; Younghee Park; Satish Ukkusuri; Alvaro A. Cardenas,,,dddas2024.txt
+6,2024,paper,Data Poisoning: An Overlooked Threat to Power Grid Resilience,Nora Agah; Javad Mohammadi; Alex Aved; David Ferris; Erika Ardiles-Cruz; Philip Morrone,,,dddas2024.txt
+6,2024,paper,GAN-Based Approach for Detecting Energy Deception Attacks in CPS,Papa Pene; Weixian Liao; Wei Yu,,,dddas2024.txt
+6,2024,paper,Adversarial Attacks and Data-Driven Dynamic Outlier Detection Systems,Tahir Ekin; Laxmi Shaw; Venkata Surya Bellamkonda,,,dddas2024.txt
+6,2024,paper,Utilizing Matrix Profile with the DDDAS Framework for Anomaly Detection in Nuclear Security,Miltiadis Alamaniotis,,,dddas2024.txt
+6,2024,paper,Development of an Edge Resilient ML Ensemble to Tolerate ICS Adversarial Attacks,Likai Yao; Qinxuan Shi; Zhanglong Yang; Sicong Shao; Salim Hariri,,,dddas2024.txt
+6,2024,paper,Data-Driven Early Detection of Infectious Disease Symptoms Using Wearable Sensor Data: A Transformer-Based Unsupervised Approach,Shiyang Sima; Ritika Chaturvedi; Hossein Ghasemkhani; Alok Chaturvedi,,,dddas2024.txt
+6,2024,paper,A Spiral-Theoretic Approach for Trustworthy AI/ML in DDDAS,Aspassia Daskalopulu; Alexander Chroneos; Ioannis Goulatis; Lefteri Tsoukalas,,,dddas2024.txt
+6,2024,paper,Data-Driven Pixel Control: Challenges and Prospects,Saurabh Farkya; Zachary A. Daniels; Aswin Raghavan; Gooitzen van der Wal; Michael Isnardi; Michael Piacentino; David Zhang,,,dddas2024.txt
+6,2024,paper,Dynamic Data-Driven Approach for LEO PNT Selection of Satellites with Poorly Known Ephemerides,Joe Saroufim; Zaher M. Kassas,,,dddas2024.txt
+6,2024,paper,"Improving Physics-Based Motion and Physical Parameter Estimations of a Tumbling, Non-cooperative Space Object Through DDDAS",Rabiul Hasan Kabir; Xiaoli Bai,,,dddas2024.txt
+6,2024,paper,An Expected KLD Based Censoring Strategy for Target Tracking in Distributed Sensor Networks,David Bordenkircher; Ruixin Niu,,,dddas2024.txt
+6,2024,paper,Reliable AI for UAVs Through Control/Perception Co-design,Veera Venkata Ram Murali Krishna Ra Muvva; Kunjan Theodore Joseph; Marilyn Wolf; Santosh Pitla,,,dddas2024.txt
+6,2024,paper,Constraint-Aware Diffusion Models for Trajectory Optimization,Anjian Li; Zihan Ding; Adji Bousso Dieng; Ryne Beeson,,,dddas2024.txt
+6,2024,paper,Data-Driven Dynamics of Robot Locomotion on Granular Media,Christina Nikiforidou; Balakumar Balachandran,,,dddas2024.txt
+6,2024,paper,A Physics-Enhanced Deep Learning Model for Fast Prediction of the Behavior of a Forced Dynamic System,Yufeng Sun; Ou Ma,,,dddas2024.txt
+6,2024,paper,Edge-to-Cloud AI-Assisted Augmented Reality DDDAS Framework for Robust and Real-Time Assistance to Operators,Robert Canady; Akhilesh Raj; Bach Tran; Shivakumar Sastry; Aniruddha Gokhale,,,dddas2024.txt
+6,2024,paper,CAD Model Guided Semantic Segmentation for Radar Micro-UAV Signature Synthesis Across Different Clutter Environments,Sean Kearney; Sevgi Z. Gurbuz,,,dddas2024.txt
+6,2024,paper,Towards Reliable Neural Optimizers: A Permutation Equivariant Neural Approximation for Information Processing Applications,Meiyi Li; Javad Mohammadi,,,dddas2024.txt
+6,2024,paper,Fast Topological Data Analysis Features for Nonstationary Time Series,Daniel A. Salazar Martinez; Arman Razmarashooli; Yang Kang Chua; Simon Laflamme; Chao Hu; Paul T. Schrader; Austin R. J. Downey; Jason D. Bakos; Negash Begashaw; Gurcan Comert; Jacob Dodson,,,dddas2024.txt
+6,2024,paper,Predictive Modeling of Application Runtime in Dragonfly Systems,Pietro Lodi Rizzini; Xin Wang; Kevin A. Brown; Sourav Medya; Zhiling Lan,,,dddas2024.txt
+6,2024,paper,Adaptive Data Driven Network Slicing and Resource Blocks Assignment Using Deep Reinforcement Learning,Abdullah Alsaheal; Brent Langhals; Nurcin Celik,,,dddas2024.txt
+6,2024,paper,Explainable Diffusion Model via Schrödinger Bridge in Multimodal Image Translation,Zhengyi Lu; Robert Ewing; Erik Blasch; Jia Li,,,dddas2024.txt
+6,2024,paper,Using Mamba for Modeling Dynamical Systems in a Limited Data Scenario,Hunter Quebedeaux; Tarek A. Elgohary,,,dddas2024.txt
+6,2024,paper,Application of a State Space Based Neural Network Model for Uncertainty Propagation in Dynamical Systems,Pugazhenthi Sivasankar; Hunter Quebedeaux; Tarek A. Elgohary,,,dddas2024.txt
+6,2024,paper,From Positive to Negative: On the Role of Negative Data in Enhancing Generative Models for Engineering Constraint Satisfaction,Lyle Regenwetter; Faez Ahmed,,,dddas2024.txt
+6,2024,session,Materials Systems,Miltiadis Alamaniotis,,,dddas2024.txt
+6,2024,session,Security Systems I,Na Li,,,dddas2024.txt
+6,2024,session,Learning Methods,Molei Tao,,,dddas2024.txt
+6,2024,session,Environmental Systems I,Nurcin Celik,,,dddas2024.txt
+6,2024,session,Security Systems II,Francesco Restuccia,,,dddas2024.txt
+6,2024,session,Tracking Systems,Salim Hariri,,,dddas2024.txt
+6,2024,session,Environmental Systems II,Haibin Ling,,,dddas2024.txt
+6,2024,session,Aerospace Systems and Geomechanics,Marilyn Wolf,,,dddas2024.txt
+6,2024,session,Automation and Robotics,Zachary A. Daniels,,,dddas2024.txt
+6,2024,session,AI/DL Techniques,Jie Wei,,,dddas2024.txt
+7,2026,talk,Tutorial: Topological Data Analysis: Theory and Applications to Machine Learning; Digital Twins,Paul T. Schrader; Andreas Savakis,,,dddas2026.txt
+7,2026,talk,Tutorial: AI for Critical Infrastructure: From Learning to Adaptive and Agentic Systems,Miltiadis Alamaniotis,,,dddas2026.txt
+7,2026,keynote,From Aerospace Structures to Hypersonics: The Evolving Role of DDDAS in Aerospace Engineering,Artem Korobenko,,,dddas2026.txt
+7,2026,session,Materials Systems I,Frederica Darema,,,dddas2026.txt
+7,2026,paper,Data-Driven Framework for Hydroslamming,Christina Nikiforidou; Samuel Lee; Kenneth Kiger; James H. Duncan; Miao Yu; Balakumar Balachandran,Materials Systems I,,dddas2026.txt
+7,2026,paper,Damage Classification for 3D Point Cloud Data via 3D Data Analysis and Vision Foundation Model-based 2D Projections,Evan Perez; Kalelo Dukuray; Erika Ardiles-Cruz; Jie Wei,Materials Systems I,,dddas2026.txt
+7,2026,paper,Physics-Informed Thermal Field Reconstruction for Melt-Pool Monitoring in Laser Powder Bed Fusion,Petros Spiliopoulos; Sandipan Mishra; Fotis Kopsaftopoulos,Materials Systems I,,dddas2026.txt
+7,2026,keynote,Resilience of Critical Infrastructure Systems,Andrew Hong,Materials Systems I,,dddas2026.txt
+7,2026,session,Materials Systems II,Miltiadis Alamaniotis,,,dddas2026.txt
+7,2026,paper,A Traction Boundary Value Problem Approach to the Self-Sensing Inverse Problem,Saranya Ravva; Levi Li; Tyler Tallman,Materials Systems II,,dddas2026.txt
+7,2026,paper,GAMMA: A Physics-Guided Algorithm for Generalized Anisotropic Multi-Modal Analysis of Ultrasonic Guided Waves,Charlie Tran; Michael MacIsaac; Amanda Beck; Woohyun Eum; Ghatu Subhash; Joel B. Harley,Materials Systems II,,dddas2026.txt
+7,2026,paper,Vision-Based Sensing of Base and Object Vibration in Additive Manufacturing,Xing Quan Wang; Zixiao Wei; Chinedum E. Okwudire; Grace X. Gu,Materials Systems II,,dddas2026.txt
+7,2026,paper,"Integrated Multimodal AI System for Retrieval-Augmented Reasoning, Object Sensing, and Damage Analysis",Kalelo Dukuray; Israel Pina; Evan Perez; Erika Ardiles-Cruz; Jie Wei,Materials Systems II,,dddas2026.txt
+7,2026,paper,Time Series Foundation Models and Stochastic Functional Time Series Models for Dynamic Data-Driven Inference under Varying Operating States,Christos V. Stamopoulos; Shinan Huang; Fotis Kopsaftopoulos,Materials Systems II,,dddas2026.txt
+7,2026,keynote,A Look at the Stars: Exploiting Non-cooperative LEO Satellites for Navigation,Zaher M. Kassas,Materials Systems II,,dddas2026.txt
+7,2026,keynote,Computing Through Uncertainty: From Dynamical Systems to Autonomous Decisions,Puneet Singla,Materials Systems II,,dddas2026.txt
+7,2026,session,Environmental Systems,Austin R. J. Downey,,,dddas2026.txt
+7,2026,paper,"An AI-Based OSSE Framework to Evaluate Learned Physical Consistency: A Multi-Model Study Using FourCastNet, Aurora, Prithvi WxC, and GraphCast",Yash Diggikar; Milton Halem,Environmental Systems,,dddas2026.txt
+7,2026,paper,A Computationally Efficient Adaptive Sampling Framework for Localized TDA of Earthworks in a DDDAS Framework,Mohsen Gol Zardian; A. Q. M. Zohuruzzaman; Weicong Feng; Austin R. J. Downey; Jie Wei; Sadik Khan; Paul T. Schrader; Erik Blasch; Erika Ardiles-Cruz; Jason D. Bakos; Jasim Imran,Environmental Systems,,dddas2026.txt
+7,2026,paper,On the Transferability of Agricultural Weed Detection Under Cross-Field Distribution Shift,Nikhilesh Prabhakar; Pranuthi Tenali; Athresh Karanam; Wilfredo Abudeye Fernandez; Shekhar Borah; Erik Blasch; Prabha Sundaravadivel; Sriraam Natarajan,Environmental Systems,,dddas2026.txt
+7,2026,session,Space Situational Awareness I,Erik Blasch,,,dddas2026.txt
+7,2026,paper,IRIS-EM: A Physics-Consistent Multi-Modal Simulation Framework for Synthetic Battlefield Data Generation,Branndon Jones; Kane Miller; Amir Shirkhodaie; Eric Grigorian; Josh Gaston,Space Situational Awareness I,,dddas2026.txt
+7,2026,paper,A Dynamic Data Driven Approach for LEO Satellite Selection-Enabled Ephemeris Generation,Samer Hayek; Sharbel Kozhaya; Joe Saroufim; Zaher M. Kassas,Space Situational Awareness I,,dddas2026.txt
+7,2026,paper,"Physics-ML Fusion Algorithm for Predicting Motion of an Unknown, Non-cooperative, and Torque-free Tumbling Space Object under Long-term Occlusion with Experimental Validation",Rabiul Hasan Kabir; Xiaoli Bai,Space Situational Awareness I,,dddas2026.txt
+7,2026,session,Space Situational Awareness II,Erik Blasch,,,dddas2026.txt
+7,2026,paper,Sensor Sensitivity in Self-Progressive Learning Flight Awareness,Tanay Topac; Fu-Kuo Chang,Space Situational Awareness II,,dddas2026.txt
+7,2026,paper,Beyond Attacker-Defender Ratios in Counter-Swarm Defense,Diego Ortiz Barbosa; Eya Badal Abdisho; Oliver Chang; Luis Burbano; Zengxiang Lei; Eunhan Ka; Satish Ukkusuri; Leilani H. Gilpin; Alvaro A. Cardenas,Space Situational Awareness II,,dddas2026.txt
+7,2026,paper,Simulation-Augmented Curriculum Hierarchical Reinforcement Learning for UAV Navigation: A DDDAS-Oriented Architecture,Adebayo Braimah; Garrett Katz; Simon Khan; Erik Blasch; Jian Li,Space Situational Awareness II,,dddas2026.txt
+7,2026,paper,Topological Data Analysis for Trust and Reputation Assessment in UAV Swarm Behavior,Ryan J. Dorestal; Thomas Maher; Paul T. Schrader,Space Situational Awareness II,,dddas2026.txt
+7,2026,session,Foundational Methods I,Dimitris N. Metaxas,,,dddas2026.txt
+7,2026,paper,Complexity Bounds and Approaches to Learning Projected Gradient Descent Solver Iterates,Anjian Li; Ryne Beeson,Foundational Methods I,,dddas2026.txt
+7,2026,paper,Semantic Heterogeneous-Agent Reinforcement Learning Systems,Mohammad Abdi; Francesca Meneghello; Nathaniel D. Bastian; Francesco Restuccia,Foundational Methods I,,dddas2026.txt
+7,2026,paper,Bayesian Evidence Accumulation for Graph-Based Learning in Dynamic Data-Driven Applications Systems,Moises Ponce; Sarah Harkins Dayton; Ioannis Schizas; Vasileios Maroulas,Foundational Methods I,,dddas2026.txt
+7,2026,paper,The Blind-Spot Problem in Nonstationary Gaussian Bandits: Monitoring versus Discovery,Michael N. Katehakis; Sheldon M. Ross,Foundational Methods I,,dddas2026.txt
+7,2026,paper,SPRAP: Speculative Parallel Boundary Matrix Reduction for Persistent Homology on FPGAs,Jack Bonfiglio; Paul T. Schrader; Erik Blasch; Francesco Restuccia,Foundational Methods I,,dddas2026.txt
+7,2026,session,Digital Twins Systems,Frederica Darema,,,dddas2026.txt
+7,2026,paper,PortTwin: An AI-Based Dynamic Digital Twin for Predictive Safety and Operational Resilience in Container Ports,Gaurav Sharma; Milton Halem; Yaacov Yesha,Digital Twins Systems,,dddas2026.txt
+7,2026,paper,Lightweight Digital Twins for Space Systems,Josue Luna Olague; Andres Enriquez Fernandez; Luis Rodolfo Garcia Carrillo; Erik Blasch; John Bird; Angel Flores-Abad,Digital Twins Systems,,dddas2026.txt
+7,2026,paper,Deep Learning-based Surrogate Model of a Space Robotic System for Instant Prediction of Dynamic Behavior,Omar Al-Thehabey; Waite Wiseman,Digital Twins Systems,,dddas2026.txt
+7,2026,session,Security-Reliability Systems,Erik Blasch,,,dddas2026.txt
+7,2026,paper,Manifold-Constrained Anomaly Detection in Streaming Poisson Sensor Data: A DDDAS Framework for Mobile Radiological Search,Derian Mowen; Miltiadis Alamaniotis,Security-Reliability Systems,,dddas2026.txt
+7,2026,paper,Event-Based Learning Methodology (EBLM): A Dynamic Data-Driven Application Systems Framework for Human-AI Workflow Assistance,Abdullah Alsaheal; Nurcin Celik,Security-Reliability Systems,,dddas2026.txt
+7,2026,paper,A Dynamic Data-Driven Framework for Continuous Authorization in HPC Workflows,Abhimanyu Chawla; Mahmoud Abdelgawad; Indrakshi Ray,Security-Reliability Systems,,dddas2026.txt
+7,2026,paper,Dynamic Data-Driven Cyber Defense for Industrial Control Systems Using P4-Based Cross-Layer Telemetry,Haden Fowler; Reuben Samson Raj; Dong Jin,Security-Reliability Systems,,dddas2026.txt
+7,2026,paper,Optimizing Age of Information and Reconstruction Error for Asymmetric Broadcast Networks via Probabilistic Preemption,Kareem Olama; Sunjung Kang; Christopher G. Brinton,Security-Reliability Systems,,dddas2026.txt
+7,2026,paper,Reliable Fusion of Conflicting Experts,Pranuthi Tenali; Sahil Sidheekh; Saurabh Mathur; Vijayalakshmi Saravanan; Erik Blasch; Kristian Kersting; Sriraam Natarajan,Security-Reliability Systems,,dddas2026.txt
+7,2026,keynote,An Update on Quantum-Centric Supercomputing,Seetharami Seelam,Security-Reliability Systems,,dddas2026.txt
+7,2026,keynote,Decision Dynamics for Agents in Contested Spaces with Real-Time Sensing of Evolving Interaction,Naomi Ehrich Leonard,Security-Reliability Systems,,dddas2026.txt
+7,2026,session,"Power Systems, Infrastructure Security",Alok Chaturvedi,,,dddas2026.txt
+7,2026,paper,Evaluating Grid Resilience in the Era of Ever-Increasing Data Centers,Yuhan Du; Jake Robbennolt; Erika Ardiles-Cruz; Javad Mohammadi,"Power Systems, Infrastructure Security",,dddas2026.txt
+7,2026,paper,Analytical Bounds for Resilient Shared Autonomous Electric Vehicle Fleet Planning: Bridging Passenger Service Quality and Vehicle-to-Grid Optimization,Jake Robbennolt; Stephen D. Boyles; Javad Mohammadi,"Power Systems, Infrastructure Security",,dddas2026.txt
+7,2026,paper,Turning Voltage Sensitivity into Safe Action: Reweighted Offline Volt/VAR Control from Routine Logs,Jingyi Yuan; Hamad Alduaij; Yang Weng,"Power Systems, Infrastructure Security",,dddas2026.txt
+7,2026,paper,Proof-of-ENF: Physical Attestation for Sybil-Resistant Consensus in Lightweight IoT Blockchains,Mohsen Hatami; Hozefa Lakadawala; Jordan Madden; Xiaohua Li; Erika Ardiles-Cruz; Erik Blasch; Yu Chen,"Power Systems, Infrastructure Security",,dddas2026.txt
+7,2026,session,Computer Vision Systems,Dimitris N. Metaxas,,,dddas2026.txt
+7,2026,paper,A Data-Driven Approach for Optical Reference-Guided Optimization of Millimeter-Wave Imaging,Lhamo Dorje; Jordan Madden; Soamar Homsi; Yu Chen; Xiaohua Li,Computer Vision Systems,,dddas2026.txt
+7,2026,paper,pointRender: A Pointcloud-Friendly Render for View-based Point Cloud Classification,Weicong Feng; Jie Wei; Erika Ardiles-Cruz,Computer Vision Systems,,dddas2026.txt
+7,2026,session,Health Systems,Erik Blasch,,,dddas2026.txt
+7,2026,paper,DDDAS Architecture for Non-Classical Decision Dynamics,Alok Chaturvedi; Qinqin Zhou; Ritika Chaturvedi; Shiyang Sima,Health Systems,,dddas2026.txt
+7,2026,paper,Dynamic Structural Causal Modeling for Sleep,Ranveer Singh; Saurabh Mathur; Pranuthi Tenali; Arun Badi; Sriraam Natarajan,Health Systems,,dddas2026.txt
+7,2026,session,Foundational Methods II,,,,dddas2026.txt
+7,2026,paper,A Systematic Evaluation of Adversarial Robustness in Semantic Communication,Jordan Madden; Lhamo Dorje; Yu Chen; Xiaohua Li,Foundational Methods II,,dddas2026.txt
+7,2026,paper,Polynomial Chaos Expansion Based Nonlinear Filtering of Stochastic Processes,David Bordenkircher; Ruixin Niu,Foundational Methods II,,dddas2026.txt
+7,2026,paper,Radar-based Multi-Task Learning of Physical Characteristics to Establish New UAV Prototypes,Sean Kearney; Sevgi Z. Gurbuz,Foundational Methods II,,dddas2026.txt
+7,2026,paper,Machine Learning Accelerated Uncertainty Quantification in Astrodynamics using Structured State Space Sequence Models,Hunter Quebedeaux; Tarek A. Elgohary,Foundational Methods II,,dddas2026.txt
+7,2026,paper,Use of Information Filter to Bolster Non-Exquisite Sensing Capacity,Jackson Artis; Gregory Falco,Foundational Methods II,,dddas2026.txt
