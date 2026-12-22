@@ -3,8 +3,8 @@ id: dddas
 short: "DDDAS"
 name: "InfoSymbiotics/Dynamic Data Driven Applications Systems meetings"
 edition_word: meeting
-repo: https://github.com/ZeboZebo702/DDDAS_atlas
-site: https://zebozebo702.github.io/DDDAS_atlas/
+repo: https://github.com/ATLAS-science/DDDAS_atlas
+site: https://atlas-science.github.io/DDDAS_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at the InfoSymbiotics/Dynamic Data Driven Applications Systems meetings (DDDAS):
   meetings on computer models that take in fresh measurements while they run, and steer the next measurements. In 2017 it was a workshop with SASO in Tucson; the conferences of the same community were held in 2016 and 2017 and every second year since 2020.

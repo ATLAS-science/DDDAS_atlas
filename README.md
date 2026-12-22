@@ -1,6 +1,6 @@
 # DDDAS Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/DDDAS_atlas/**
+**Open the atlas: https://atlas-science.github.io/DDDAS_atlas/**
 
 A map of the people of **the InfoSymbiotics/Dynamic Data Driven Applications Systems meetings (DDDAS)**: meetings on computer models that take in fresh measurements while they run, and steer the next measurements.
 
