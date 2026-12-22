@@ -1,0 +1,149 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same:
+  - ids: ["name:andreas-savakis", "name:andeas-savakis"]
+    confidence: high
+    evidence: "One person, printed in 2 ways in the programmes and books of the same meeting."
+  - ids: ["name:miltiadis-alamaniotis", "name:miltos-alamaniotis"]
+    confidence: high
+    evidence: "One person, printed in 2 ways in the programmes and books of the same meeting."
+  - ids: ["name:artem-korobenko", "name:a-korobenko"]
+    confidence: high
+    evidence: "One person, printed in 2 ways in the programmes and books of the same meeting."
+  - ids: ["name:erika-ardiles-cruz", "name:erika-ardiles-cruz", "name:erika-adiles-cruz"]
+    confidence: high
+    evidence: "One person, printed in 3 ways in the programmes and books of the same meeting."
+  - ids: ["name:yaacov-yesha", "name:ya-yesha"]
+    confidence: high
+    evidence: "One person, printed in 2 ways in the programmes and books of the same meeting."
+  - ids: ["name:john-j-bird", "name:john-bird"]
+    confidence: high
+    evidence: "One person, printed in 2 ways in the programmes and books of the same meeting."
+  - ids: ["name:david-bordenkircher", "name:dave-bordenkircher"]
+    confidence: high
+    evidence: "One person, printed in 2 ways in the programmes and books of the same meeting."
+  - ids: ["name:sevgi-z-gurbuz", "name:sevgi-zubeyde-gurbuz"]
+    confidence: high
+    evidence: "One person, printed in 2 ways in the programmes and books of the same meeting."
+  - ids: ["name:michael-s-seablom", "name:michael-seablom"]
+    confidence: high
+    evidence: "One person, printed in 2 ways in the programmes and books of the same meeting."
+  - ids: ["name:irene-m-gregory", "name:irene-gregory"]
+    confidence: high
+    evidence: "One person, printed in 2 ways in the programmes and books of the same meeting."
+  - ids: ["name:thomas-c-henderson", "name:thomas-henderson"]
+    confidence: high
+    evidence: "One person, printed in 2 ways in the programmes and books of the same meeting."
+  - ids: ["name:carlos-a-varela", "name:carlos-varela"]
+    confidence: high
+    evidence: "One person, printed in 2 ways in the programmes and books of the same meeting."
+  - ids: ["name:eric-w-frew", "name:eric-frew"]
+    confidence: high
+    evidence: "One person, printed in 2 ways in the programmes and books of the same meeting."
+  - ids: ["name:matthew-j-hoffman", "name:matthew-hoffman"]
+    confidence: high
+    evidence: "One person, printed in 2 ways in the programmes and books of the same meeting."
+  - ids: ["name:zachary-a-daniels", "name:zachary-alan-daniels"]
+    confidence: high
+    evidence: "One person, printed in 2 ways in the programmes and books of the same meeting."
+  - ids: ["name:styliani-pantopoulou", "name:stella-pantopoulou"]
+    confidence: high
+    evidence: "One person, printed in 2 ways in the programmes and books of the same meeting."
+  - ids: ["name:lefteri-h-tsoukalas", "name:lefteri-tsoukalas"]
+    confidence: high
+    evidence: "One person, printed in 2 ways in the programmes and books of the same meeting."
+  - ids: ["name:yuri-bazilevs", "name:y-bazilevs"]
+    confidence: high
+    evidence: "One person, printed in 2 ways in the programmes and books of the same meeting."
+  - ids: ["name:harsha-vardhan-tetali", "name:harsha-tetali"]
+    confidence: high
+    evidence: "One person, printed in 2 ways in the programmes and books of the same meeting."
+  - ids: ["name:jennifer-sleeman", "name:j-sleeman"]
+    confidence: high
+    evidence: "One person, printed in 2 ways in the programmes and books of the same meeting."
+
+different:
+  - ids: ["name:zekun-yang", "name:z-yang"]
+    confidence: high
+    evidence: "Z. Yang (2022, a digital twin of wildfires with Milton Halem) and Zekun Yang (2024, vibration of structures) work with different people on different topics."
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:akhilesh-raj-dblpceixfiia, dblp: "248/5880"}
+  - {id: name:ali-akoglu-dblpgdxcadb, dblp: "63/2031"}
+  - {id: name:alvaro-a-cardenas-dblpeixgbbj, dblp: "48/6119"}
+  - {id: name:anirban-mandal-dblpdbxghfh, dblp: "31/6757"}
+  - {id: name:aniruddha-gokhale-dblpidxcih, dblp: "83/287"}
+  - {id: name:austin-r-j-downey-dblpcbhxdffi, dblp: "217/3558"}
+  - {id: name:chung-sheng-li-dblpdaxfiej, dblp: "30/5849"}
+  - {id: name:cihan-tunc-dblpfixiiie, dblp: "58/8884"}
+  - {id: name:conrad-s-tucker-dblpbdgxhjbg, dblp: "136/7916"}
+  - {id: name:daniel-balasubramanian-dblpecxfiaf, dblp: "42/5805"}
+  - {id: name:daniel-balouek-thomert-dblpbgjxajjh, dblp: "169/0997"}
+  - {id: name:daniel-coble-dblpdfgxdafi, dblp: "356/3058"}
+  - {id: name:dimitris-n-metaxas-dblpmxdnmetaxas, dblp: "m/DNMetaxas"}
+  - {id: name:dong-jin-dblpggxdgaye, dblp: "66/360-4"}
+  - {id: name:eduard-gibert-renart-dblpbgbxfddj, dblp: "161/5339"}
+  - {id: name:eric-brewer-dblpbxericabrewer, dblp: "b/EricABrewer"}
+  - {id: name:eric-lyons-dblpdgxgded, dblp: "36/6343"}
+  - {id: name:ewa-deelman-dblpdxewadeelman, dblp: "d/EwaDeelman"}
+  - {id: name:fillia-makedon-dblpmxfilliamakedon, dblp: "m/FilliaMakedon"}
+  - {id: name:frederica-darema-dblpgfxfcbd, dblp: "65/5213"}
+  - {id: name:george-kesidis-dblphjxffhb, dblp: "79/5571"}
+  - {id: name:george-york-dblphjxcehc, dblp: "79/2472"}
+  - {id: name:georgios-theodoropoulos-dblpfbxhfbeyb, dblp: "51/7514-1"}
+  - {id: name:gregory-ditzler-dblphexhjhf, dblp: "74/7975"}
+  - {id: name:ilkay-altintas-dblpjfxgehf, dblp: "95/6475"}
+  - {id: name:indrakshi-ray-dblprxindrakshiray, dblp: "r/IndrakshiRay"}
+  - {id: name:jason-d-bakos-dblpfhxfbjd, dblp: "57/5193"}
+  - {id: name:jian-liu-dblpdfxcjfyba, dblp: "35/295-10"}
+  - {id: name:jiaqi-yan-dblphjxiaeb, dblp: "79/8041"}
+  - {id: name:jie-wei-dblpdfxdiaa, dblp: "35/3800"}
+  - {id: name:karen-willcox-dblpdbxdifb, dblp: "31/3851"}
+  - {id: name:kevin-a-brown-dblpbfaxjjci, dblp: "150/9928"}
+  - {id: name:kevin-lesniak-dblpcahxdefc, dblp: "207/3452"}
+  - {id: name:komal-thareja-dblpcfcxbafc, dblp: "252/1052"}
+  - {id: name:kunjan-theodore-joseph-dblpdhixagde, dblp: "378/0634"}
+  - {id: name:kyo-lee-dblpibxjiad, dblp: "81/9803"}
+  - {id: name:mahmoud-abdelgawad-dblpbggxecgg, dblp: "166/4266"}
+  - {id: name:manish-parashar-dblppxmanishparashar, dblp: "p/ManishParashar"}
+  - {id: name:maria-pantopoulou-dblpcifxaddb, dblp: "285/0331"}
+  - {id: name:marilyn-wolf-dblpdhgxgfgg, dblp: "376/6566"}
+  - {id: name:mathew-burrows-dblpcahxdfbh, dblp: "207/3517"}
+  - {id: name:michael-isnardi-dblpccxcfab, dblp: "22/2501"}
+  - {id: name:michael-n-katehakis-dblpabxbiae, dblp: "01/1804"}
+  - {id: name:michael-w-mahoney-dblpbaxgjhi, dblp: "10/6978"}
+  - {id: name:michael-zink-dblpbexfajc, dblp: "14/5092"}
+  - {id: name:milton-halem-dblpfdxbeji, dblp: "53/1498"}
+  - {id: name:mohammad-abdi-dblpddcxfbif, dblp: "332/5185"}
+  - {id: name:nathaniel-d-bastian-dblpbdcxfidh, dblp: "132/5837"}
+  - {id: name:paul-bogdan-dblpafxffdj, dblp: "05/5539"}
+  - {id: name:paul-ruth-dblpebxefeb, dblp: "41/4541"}
+  - {id: name:pratik-satam-dblpbghxdfbf, dblp: "167/3515"}
+  - {id: name:qinxuan-shi-dblpdiixahdi, dblp: "388/0738"}
+  - {id: name:rami-bahsoon-dblpgbxeega, dblp: "61/4460"}
+  - {id: name:robert-ewing-dblpbgxddch, dblp: "16/3327"}
+  - {id: name:salim-hariri-dblpdixccic, dblp: "38/2282"}
+  - {id: name:samuel-klein-dblpcahxdfcg, dblp: "207/3526"}
+  - {id: name:santosh-pitla-dblpdhixahda, dblp: "378/0730"}
+  - {id: name:sara-minaeian-dblpbedxahga, dblp: "143/0760"}
+  - {id: name:seunghan-lee-dblpjcxiheg, dblp: "92/8746"}
+  - {id: name:shuvra-bhattacharyya-dblpbxshuvrasbhattacharyya, dblp: "b/ShuvraSBhattacharyya"}
+  - {id: name:sicong-shao-dblpcahxdfeb, dblp: "207/3541"}
+  - {id: name:sin-yong-tan-dblpeaxbhd, dblp: "40/173"}
+  - {id: name:soamar-homsi-dblpbgbxaijb, dblp: "161/0891"}
+  - {id: name:soumik-sarkar-dblpddxhafd, dblp: "33/7053"}
+  - {id: name:sourav-medya-dblpbhixdacb, dblp: "178/3021"}
+  - {id: name:theodore-s-rappaport-dblpahxcbcd, dblp: "07/2123"}
+  - {id: name:vahid-tarokh-dblpbfxcacg, dblp: "15/2026"}
+  - {id: name:veera-venkata-ram-murali-krishna-ra-muvva-dblpcjbxjide, dblp: "291/9834"}
+  - {id: name:xenofon-koutsoukos-dblpbbxfefd, dblp: "11/5453"}
+  - {id: name:yifei-yuan-dblpafxegbc, dblp: "05/4612"}
+  - {id: name:youakim-badr-dblpjdxfcb, dblp: "93/521"}
+  - {id: name:young-jun-son-dblpicxfife, dblp: "82/5854"}
+  - {id: name:yu-ding-dblphhxgihb, dblp: "77/6871"}
+  - {id: name:zhanglong-yang-dblpdiixbebg, dblp: "388/1416"}
+  - {id: name:zhiling-lan-dblpahxcaah, dblp: "07/2007"}
+  - {id: name:zihan-ding-dblpcccxdfed, dblp: "222/3543"}

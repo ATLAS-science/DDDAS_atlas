@@ -1,0 +1,68 @@
+# DDDAS 2026 (6th DDDAS), held on its own
+# source: https://dddas2026.rutgers.edu/ (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@talk Tutorial: Topological Data Analysis: Theory and Applications to Machine Learning; Digital Twins | Paul T. Schrader; Andreas Savakis
+@talk Tutorial: AI for Critical Infrastructure: From Learning to Adaptive and Agentic Systems | Miltiadis Alamaniotis
+@keynote From Aerospace Structures to Hypersonics: The Evolving Role of DDDAS in Aerospace Engineering | Artem Korobenko
+@session Materials Systems I | Frederica Darema {Frederica Darema Dblpgfxfcbd}
+Data-Driven Framework for Hydroslamming | Christina Nikiforidou; Samuel Lee; Kenneth Kiger; James H. Duncan; Miao Yu; Balakumar Balachandran
+Damage Classification for 3D Point Cloud Data via 3D Data Analysis and Vision Foundation Model-based 2D Projections | Evan Perez; Kalelo Dukuray; Erika Ardiles-Cruz; Jie Wei {Jie Wei Dblpdfxdiaa}
+Physics-Informed Thermal Field Reconstruction for Melt-Pool Monitoring in Laser Powder Bed Fusion | Petros Spiliopoulos; Sandipan Mishra; Fotis Kopsaftopoulos
+@keynote Resilience of Critical Infrastructure Systems | Andrew Hong
+@session Materials Systems II | Miltiadis Alamaniotis
+A Traction Boundary Value Problem Approach to the Self-Sensing Inverse Problem | Saranya Ravva; Levi Li; Tyler Tallman
+GAMMA: A Physics-Guided Algorithm for Generalized Anisotropic Multi-Modal Analysis of Ultrasonic Guided Waves | Charlie Tran; Michael MacIsaac; Amanda Beck; Woohyun Eum; Ghatu Subhash; Joel B. Harley
+Vision-Based Sensing of Base and Object Vibration in Additive Manufacturing | Xing Quan Wang; Zixiao Wei; Chinedum E. Okwudire; Grace X. Gu
+Integrated Multimodal AI System for Retrieval-Augmented Reasoning, Object Sensing, and Damage Analysis | Kalelo Dukuray; Israel Pina; Evan Perez; Erika Ardiles-Cruz; Jie Wei {Jie Wei Dblpdfxdiaa}
+Time Series Foundation Models and Stochastic Functional Time Series Models for Dynamic Data-Driven Inference under Varying Operating States | Christos V. Stamopoulos; Shinan Huang; Fotis Kopsaftopoulos
+@keynote A Look at the Stars: Exploiting Non-cooperative LEO Satellites for Navigation | Zaher M. Kassas
+@keynote Computing Through Uncertainty: From Dynamical Systems to Autonomous Decisions | Puneet Singla
+@session Environmental Systems | Austin R. J. Downey {Austin R. J. Downey Dblpcbhxdffi}
+An AI-Based OSSE Framework to Evaluate Learned Physical Consistency: A Multi-Model Study Using FourCastNet, Aurora, Prithvi WxC, and GraphCast | Yash Diggikar; Milton Halem {Milton Halem Dblpfdxbeji}
+A Computationally Efficient Adaptive Sampling Framework for Localized TDA of Earthworks in a DDDAS Framework | Mohsen Gol Zardian; A. Q. M. Zohuruzzaman; Weicong Feng; Austin R. J. Downey {Austin R. J. Downey Dblpcbhxdffi}; Jie Wei {Jie Wei Dblpdfxdiaa}; Sadik Khan; Paul T. Schrader; Erik Blasch; Erika Ardiles-Cruz; Jason D. Bakos {Jason D. Bakos Dblpfhxfbjd}; Jasim Imran
+On the Transferability of Agricultural Weed Detection Under Cross-Field Distribution Shift | Nikhilesh Prabhakar; Pranuthi Tenali; Athresh Karanam; Wilfredo Abudeye Fernandez; Shekhar Borah; Erik Blasch; Prabha Sundaravadivel; Sriraam Natarajan
+@session Space Situational Awareness I | Erik Blasch
+IRIS-EM: A Physics-Consistent Multi-Modal Simulation Framework for Synthetic Battlefield Data Generation | Branndon Jones; Kane Miller; Amir Shirkhodaie; Eric Grigorian; Josh Gaston
+A Dynamic Data Driven Approach for LEO Satellite Selection-Enabled Ephemeris Generation | Samer Hayek; Sharbel Kozhaya; Joe Saroufim; Zaher M. Kassas
+Physics-ML Fusion Algorithm for Predicting Motion of an Unknown, Non-cooperative, and Torque-free Tumbling Space Object under Long-term Occlusion with Experimental Validation | Rabiul Hasan Kabir; Xiaoli Bai
+@session Space Situational Awareness II | Erik Blasch
+Sensor Sensitivity in Self-Progressive Learning Flight Awareness | Tanay Topac; Fu-Kuo Chang
+Beyond Attacker-Defender Ratios in Counter-Swarm Defense | Diego Ortiz Barbosa; Eya Badal Abdisho; Oliver Chang; Luis Burbano; Zengxiang Lei; Eunhan Ka; Satish Ukkusuri; Leilani H. Gilpin; Alvaro A. Cardenas {Alvaro A. Cardenas Dblpeixgbbj}
+Simulation-Augmented Curriculum Hierarchical Reinforcement Learning for UAV Navigation: A DDDAS-Oriented Architecture | Adebayo Braimah; Garrett Katz; Simon Khan; Erik Blasch; Jian Li
+Topological Data Analysis for Trust and Reputation Assessment in UAV Swarm Behavior | Ryan J. Dorestal; Thomas Maher; Paul T. Schrader
+@session Foundational Methods I | Dimitris N. Metaxas {Dimitris N. Metaxas Dblpmxdnmetaxas}
+Complexity Bounds and Approaches to Learning Projected Gradient Descent Solver Iterates | Anjian Li; Ryne Beeson
+Semantic Heterogeneous-Agent Reinforcement Learning Systems | Mohammad Abdi {Mohammad Abdi Dblpddcxfbif}; Francesca Meneghello; Nathaniel D. Bastian {Nathaniel D. Bastian Dblpbdcxfidh}; Francesco Restuccia
+Bayesian Evidence Accumulation for Graph-Based Learning in Dynamic Data-Driven Applications Systems | Moises Ponce; Sarah Harkins Dayton; Ioannis Schizas; Vasileios Maroulas
+The Blind-Spot Problem in Nonstationary Gaussian Bandits: Monitoring versus Discovery | Michael N. Katehakis {Michael N. Katehakis Dblpabxbiae}; Sheldon M. Ross
+SPRAP: Speculative Parallel Boundary Matrix Reduction for Persistent Homology on FPGAs | Jack Bonfiglio; Paul T. Schrader; Erik Blasch; Francesco Restuccia
+@session Digital Twins Systems | Frederica Darema {Frederica Darema Dblpgfxfcbd}
+PortTwin: An AI-Based Dynamic Digital Twin for Predictive Safety and Operational Resilience in Container Ports | Gaurav Sharma; Milton Halem {Milton Halem Dblpfdxbeji}; Yaacov Yesha
+Lightweight Digital Twins for Space Systems | Josue Luna Olague; Andres Enriquez Fernandez; Luis Rodolfo Garcia Carrillo; Erik Blasch; John Bird; Angel Flores-Abad
+Deep Learning-based Surrogate Model of a Space Robotic System for Instant Prediction of Dynamic Behavior | Omar Al-Thehabey; Waite Wiseman
+@session Security-Reliability Systems | Erik Blasch
+Manifold-Constrained Anomaly Detection in Streaming Poisson Sensor Data: A DDDAS Framework for Mobile Radiological Search | Derian Mowen; Miltiadis Alamaniotis
+Event-Based Learning Methodology (EBLM): A Dynamic Data-Driven Application Systems Framework for Human-AI Workflow Assistance | Abdullah Alsaheal; Nurcin Celik
+A Dynamic Data-Driven Framework for Continuous Authorization in HPC Workflows | Abhimanyu Chawla; Mahmoud Abdelgawad {Mahmoud Abdelgawad Dblpbggxecgg}; Indrakshi Ray {Indrakshi Ray Dblprxindrakshiray}
+Dynamic Data-Driven Cyber Defense for Industrial Control Systems Using P4-Based Cross-Layer Telemetry | Haden Fowler; Reuben Samson Raj; Dong Jin {Dong Jin Dblpggxdgaye}
+Optimizing Age of Information and Reconstruction Error for Asymmetric Broadcast Networks via Probabilistic Preemption | Kareem Olama; Sunjung Kang; Christopher G. Brinton
+Reliable Fusion of Conflicting Experts | Pranuthi Tenali; Sahil Sidheekh; Saurabh Mathur; Vijayalakshmi Saravanan; Erik Blasch; Kristian Kersting; Sriraam Natarajan
+@keynote An Update on Quantum-Centric Supercomputing | Seetharami Seelam
+@keynote Decision Dynamics for Agents in Contested Spaces with Real-Time Sensing of Evolving Interaction | Naomi Ehrich Leonard
+@session Power Systems, Infrastructure Security | Alok Chaturvedi
+Evaluating Grid Resilience in the Era of Ever-Increasing Data Centers | Yuhan Du; Jake Robbennolt; Erika Ardiles-Cruz; Javad Mohammadi
+Analytical Bounds for Resilient Shared Autonomous Electric Vehicle Fleet Planning: Bridging Passenger Service Quality and Vehicle-to-Grid Optimization | Jake Robbennolt; Stephen D. Boyles; Javad Mohammadi
+Turning Voltage Sensitivity into Safe Action: Reweighted Offline Volt/VAR Control from Routine Logs | Jingyi Yuan; Hamad Alduaij; Yang Weng
+Proof-of-ENF: Physical Attestation for Sybil-Resistant Consensus in Lightweight IoT Blockchains | Mohsen Hatami; Hozefa Lakadawala; Jordan Madden; Xiaohua Li; Erika Ardiles-Cruz; Erik Blasch; Yu Chen
+@session Computer Vision Systems | Dimitris N. Metaxas {Dimitris N. Metaxas Dblpmxdnmetaxas}
+A Data-Driven Approach for Optical Reference-Guided Optimization of Millimeter-Wave Imaging | Lhamo Dorje; Jordan Madden; Soamar Homsi {Soamar Homsi Dblpbgbxaijb}; Yu Chen; Xiaohua Li
+pointRender: A Pointcloud-Friendly Render for View-based Point Cloud Classification | Weicong Feng; Jie Wei {Jie Wei Dblpdfxdiaa}; Erika Ardiles-Cruz
+@session Health Systems | Erik Blasch
+DDDAS Architecture for Non-Classical Decision Dynamics | Alok Chaturvedi; Qinqin Zhou; Ritika Chaturvedi; Shiyang Sima
+Dynamic Structural Causal Modeling for Sleep | Ranveer Singh; Saurabh Mathur; Pranuthi Tenali; Arun Badi; Sriraam Natarajan
+@session Foundational Methods II | 
+A Systematic Evaluation of Adversarial Robustness in Semantic Communication | Jordan Madden; Lhamo Dorje; Yu Chen; Xiaohua Li
+Polynomial Chaos Expansion Based Nonlinear Filtering of Stochastic Processes | David Bordenkircher; Ruixin Niu
+Radar-based Multi-Task Learning of Physical Characteristics to Establish New UAV Prototypes | Sean Kearney; Sevgi Z. Gurbuz
+Machine Learning Accelerated Uncertainty Quantification in Astrodynamics using Structured State Space Sequence Models | Hunter Quebedeaux; Tarek A. Elgohary
+Use of Information Filter to Bolster Non-Exquisite Sensing Capacity | Jackson Artis; Gregory Falco

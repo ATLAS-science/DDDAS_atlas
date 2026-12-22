@@ -1,0 +1,65 @@
+# DDDAS 2024 (5th DDDAS), held on its own
+# source: https://dddas2024.rutgers.edu/; https://doi.org/10.1007/978-3-031-94895-4_2; https://doi.org/10.1007/978-3-031-94895-4_3; https://doi.org/10.1007/978-3-031-94895-4_4; https://doi.org/10.1007/978-3-031-94895-4_5; https://doi.org/10.1007/978-3-031-94895-4_6; https://doi.org/10.1007/978-3-031-94895-4_7; https://doi.org/10.1007/978-3-031-94895-4_8; https://doi.org/10.1007/978-3-031-94895-4_9; https://doi.org/10.1007/978-3-031-94895-4_10; https://doi.org/10.1007/978-3-031-94895-4_11; https://doi.org/10.1007/978-3-031-94895-4_12; https://doi.org/10.1007/978-3-031-94895-4_13; https://doi.org/10.1007/978-3-031-94895-4_14; https://doi.org/10.1007/978-3-031-94895-4_15; https://doi.org/10.1007/978-3-031-94895-4_16; https://doi.org/10.1007/978-3-031-94895-4_17; https://doi.org/10.1007/978-3-031-94895-4_18; https://doi.org/10.1007/978-3-031-94895-4_19; https://doi.org/10.1007/978-3-031-94895-4_20; https://doi.org/10.1007/978-3-031-94895-4_21; https://doi.org/10.1007/978-3-031-94895-4_22; https://doi.org/10.1007/978-3-031-94895-4_23; https://doi.org/10.1007/978-3-031-94895-4_24; https://doi.org/10.1007/978-3-031-94895-4_25; https://doi.org/10.1007/978-3-031-94895-4_26; https://doi.org/10.1007/978-3-031-94895-4_27; https://doi.org/10.1007/978-3-031-94895-4_28; https://doi.org/10.1007/978-3-031-94895-4_29; https://doi.org/10.1007/978-3-031-94895-4_30; https://doi.org/10.1007/978-3-031-94895-4_31; https://doi.org/10.1007/978-3-031-94895-4_32; https://doi.org/10.1007/978-3-031-94895-4_33; https://doi.org/10.1007/978-3-031-94895-4_34; https://doi.org/10.1007/978-3-031-94895-4_35; https://doi.org/10.1007/978-3-031-94895-4_36; https://doi.org/10.1007/978-3-031-94895-4_37; https://doi.org/10.1007/978-3-031-94895-4_38; https://doi.org/10.1007/978-3-031-94895-4_39; https://doi.org/10.1007/978-3-031-94895-4_40; https://doi.org/10.1007/978-3-031-94895-4_41; https://doi.org/10.1007/978-3-031-94895-4_42; https://doi.org/10.1007/978-3-031-94895-4_43; https://doi.org/10.1007/978-3-031-94895-4_44 (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@talk Tutorial: Adversarial Learning: Secure and Robust | George Kesidis {George Kesidis Dblphjxffhb}; David J. Miller
+@talk Tutorial: Federated Learning | Panos Markopoulos
+@talk Tutorial: Predictive Digital Twins: From Design to Deployment | Michael G. Kapteyn; Anirban Chaudhuri; Sebastian Henao-Garcia; Karen Willcox {Karen Willcox Dblpdbxdifb}
+@keynote Updating the Top Ten Ways that DDDAS Can Save the World: An Update from the World of Drug Discovery | Sangtae Kim
+@keynote Two Foundational Wireless Technologies Born from Dynamic Data Driven Applications and Systems | Theodore S. Rappaport {Theodore S. Rappaport Dblpahxcbcd}
+@keynote AI and Beyond from the Technology Point of View | Chris White
+@panel S&T Advances through DDDAS, Reliable AI, and Digital Twins Approaches | Erik Blasch [moderator]; Na Li; Walid Saad; Brett Savoie; Molei Tao; Vahid Tarokh {Vahid Tarokh Dblpbfxcacg}; Chris White
+@keynote Learning Dynamics with Language Models and Physics | Michael W. Mahoney {Michael W. Mahoney Dblpbaxgjhi}
+@keynote Mathematical and Computational Foundations for Predictive Digital Twins at Scale | Karen Willcox {Karen Willcox Dblpdbxdifb}
+Online Fault Detection for Metal Additive Manufacturing with Data-Driven Time Series Models | Alvin Chen; Fotis Kopsaftopoulos; Sandipan Mishra
+Weight Decay Optimized Unsupervised Autoencoder Based Anomaly Detection in Uncontrolled Dynamic Structural Health Monitoring | Kang Yang; Zekun Yang; Zhihui Tian; Harsha Tetali; Joel B. Harley
+Novel Deep Learning Image Registration Techniques with Application to Microscopy Images of Metal Alloys | Nathan A. Johnston; Nathan Gaw; John Wertz; Bruce Cox; Erik Blasch; Matthew Cherry; Sean O’Rourke; Laura Homa
+A Probabilistic Machine Learning Pipeline Using Topological Descriptors for Real-Time State Estimation of High-Rate Dynamic Systems | Yang Kang Chua; Daniel Coble {Daniel Coble Dblpdfgxdafi}; Arman Razmarashooli; Steve Paul; Daniel A. Salazar Martinez; Chao Hu; Austin R. J. Downey {Austin R. J. Downey Dblpcbhxdffi}; Simon Laflamme
+Information Fusion of Ultrasonic Waves and Low-Frequency Vibrations: Leveraging Probabilistic Machine Learning and Stochastic Time Series Models for Structural Awareness | Peiyuan Zhou; Yiming Fan; Fotis Kopsaftopoulos
+Earthen Embankment Monitoring Using LiDAR Data by Randomized Consensus of Topological Data Analysis | Austin R. J. Downey {Austin R. J. Downey Dblpcbhxdffi}; Jie Wei {Jie Wei Dblpdfxdiaa}; A. Q. M. Zohuruzzaman; Paul T. Schrader; Sadik Khan; Jason Bakos {Jason D. Bakos Dblpfhxfbjd}; Weicong Feng; Erik Blasch; Erika Ardiles-Cruz
+Large Language Models for Explainable Decisions in Dynamic Digital Twins | Nan Zhang; Christian Vergara-Marcillo; Georgios Diamantopoulos; Jingran Shen; Nikos Tziritas; Rami Bahsoon {Rami Bahsoon Dblpgbxeega}; Georgios Theodoropoulos {Georgios Theodoropoulos Dblpfbxhfbeyb}
+DDDAS Probability Learning for Natural Disaster Change Detection | Weicong Feng; Adarsh Agrawal; Haibin Ling; Erik Blasch; Erika Adiles-Cruz; Paul T. Schrader; Jie Wei {Jie Wei Dblpdfxdiaa}
+Dynamic Data-Driven Digital Twin Testbed for Enhanced First Responder Training and Communication | Alyssa Cassity; Hieu Le; Hernan Santos; Erik Priest; Jian Tao
+A Dynamic Data Driven Agent Based Model for Characterizing the Space Utilization of Asian Elephants in Response to Water Availability | Anjali Purathekandy; Deepak N. Subramani
+Adaptive Multi-stage Sensor Fusion Under Neuro-Symbolic Framework for The Multi-modal Ranging System in Adverse Weather Conditions | Yajie Bao; Peng Cheng; Ping Zhuang; Yunqi Zhang; Zhengyang Fan; Genshe Chen; Erik Blasch; Khanh Pham
+Towards a Dynamic Data Driven AI Regional Weather Forecast Model | Sophia Hamer; Jennifer Sleeman; Milton Halem {Milton Halem Dblpfdxbeji}
+Autonomous Uncrewed Aircraft for Mobile Operations in Severe Weather | John Bird; Eric Frew; Brian Argrow
+Autonomous Planning for Targeted Observation of Severe Weather | Michael Moncton; Himanshu Gupta; Zachary Sunberg; Eric Frew
+Dynamic Data Driven Security Framework for Industrial Control Networks Using Programmable Switches | Reuben Samson Raj; Dong Jin {Dong Jin Dblpggxdgaye}
+Security of RF Sensing and Imaging Systems in the Age of Digital Twins | Lhamo Dorje; Qian Qu; Xiaohua Li; Yu Chen; Erika Ardiles-Cruz
+CCTV-Gun: Benchmarking Handgun Detection in CCTV Images | Zhenghong Li; Srikar Yellapragada; Kevin Bhadresh Doshi; Purva Makarand Mhasakar; Heng Fan; Jie Wei {Jie Wei Dblpdfxdiaa}; Erik Blasch; Bin Zhang; Haibin Ling
+D4: Dynamic Data-Driven Discovery of Adversarial Vehicle Maneuvers | Carlos Hernandez; Diego Ortiz Barbosa; Zengxiang Lei; Luis Burbano; Younghee Park; Satish Ukkusuri; Alvaro A. Cardenas {Alvaro A. Cardenas Dblpeixgbbj}
+Data Poisoning: An Overlooked Threat to Power Grid Resilience | Nora Agah; Javad Mohammadi; Alex Aved; David Ferris; Erika Ardiles Cruz; Philip Morrone
+GAN-Based Approach for Detecting Energy Deception Attacks in CPS | Papa Pene; Weixian Liao; Wei Yu
+Adversarial Attacks and Data-Driven Dynamic Outlier Detection Systems | Tahir Ekin; Laxmi Shaw; Venkata Surya Bellamkonda
+Utilizing Matrix Profile with the DDDAS Framework for Anomaly Detection in Nuclear Security | Miltiadis Alamaniotis
+Development of an Edge Resilient ML Ensemble to Tolerate ICS Adversarial Attacks | Likai Yao; Qinxuan Shi {Qinxuan Shi Dblpdiixahdi}; Zhanglong Yang {Zhanglong Yang Dblpdiixbebg}; Sicong Shao {Sicong Shao Dblpcahxdfeb}; Salim Hariri {Salim Hariri Dblpdixccic}
+Data-Driven Early Detection of Infectious Disease Symptoms Using Wearable Sensor Data: A Transformer-Based Unsupervised Approach | Shiyang Sima; Ritika Chaturvedi; Hossein Ghasemkhani; Alok Chaturvedi
+A Spiral-Theoretic Approach for Trustworthy AI/ML in DDDAS | Aspassia Daskalopulu; Alexander Chroneos; Ioannis Goulatis; Lefteri Tsoukalas
+Data-Driven Pixel Control: Challenges and Prospects | Saurabh Farkya; Zachary Alan Daniels; Aswin Raghavan; Gooitzen van der Wal; Michael Isnardi {Michael Isnardi Dblpccxcfab}; Michael Piacentino; David Zhang
+Dynamic Data-Driven Approach for LEO PNT Selection of Satellites with Poorly Known Ephemerides | Joe Saroufim; Zaher M. Kassas
+Improving Physics-Based Motion and Physical Parameter Estimations of a Tumbling, Non-cooperative Space Object Through DDDAS | Rabiul Hasan Kabir; Xiaoli Bai
+An Expected KLD Based Censoring Strategy for Target Tracking in Distributed Sensor Networks | Dave Bordenkircher; Ruixin Niu
+Reliable AI for UAVs Through Control/Perception Co-design | Veera Venkata Ram Murali Krishna Ra Muvva {Veera Venkata Ram Murali Krishna Ra Muvva Dblpcjbxjide}; Kunjan Theodore Joseph {Kunjan Theodore Joseph Dblpdhixagde}; Marilyn Wolf {Marilyn Wolf Dblpdhgxgfgg}; Santosh Pitla {Santosh Pitla Dblpdhixahda}
+Constraint-Aware Diffusion Models for Trajectory Optimization | Anjian Li; Zihan Ding {Zihan Ding Dblpcccxdfed}; Adji Bousso Dieng; Ryne Beeson
+Data-Driven Dynamics of Robot Locomotion on Granular Media | Christina Nikiforidou; Balakumar Balachandran
+A Physics-Enhanced Deep Learning Model for Fast Prediction of the Behavior of a Forced Dynamic System | Yufeng Sun; Ou Ma
+Edge-to-Cloud AI-Assisted Augmented Reality DDDAS Framework for Robust and Real-Time Assistance to Operators | Robert Canady; Akhilesh Raj {Akhilesh Raj Dblpceixfiia}; Bach Tran; Shivakumar Sastry; Aniruddha Gokhale {Aniruddha Gokhale Dblpidxcih}
+CAD Model Guided Semantic Segmentation for Radar Micro-UAV Signature Synthesis Across Different Clutter Environments | Sean Kearney; Sevgi Z. Gurbuz
+Towards Reliable Neural Optimizers: A Permutation Equivariant Neural Approximation for Information Processing Applications | Meiyi Li; Javad Mohammadi
+Fast Topological Data Analysis Features for Nonstationary Time Series | Daniel A. Salazar Martinez; Arman Razmarashooli; Yang Kang Chua; Simon Laflamme; Chao Hu; Paul T. Schrader; Austin R. J. Downey {Austin R. J. Downey Dblpcbhxdffi}; Jason D. Bakos {Jason D. Bakos Dblpfhxfbjd}; Negash Begashaw; Gurcan Comert; Jacob Dodson
+Predictive Modeling of Application Runtime in Dragonfly Systems | Pietro Lodi Rizzini; Xin Wang; Kevin A. Brown {Kevin A. Brown Dblpbfaxjjci}; Sourav Medya {Sourav Medya Dblpbhixdacb}; Zhiling Lan {Zhiling Lan Dblpahxcaah}
+Adaptive Data Driven Network Slicing and Resource Blocks Assignment Using Deep Reinforcement Learning | Abdullah Alsaheal; Brent Langhals; Nurcin Celik
+Explainable Diffusion Model via Schrödinger Bridge in Multimodal Image Translation | Zhengyi Lu; Robert Ewing {Robert Ewing Dblpbgxddch}; Erik Blasch; Jia Li
+Using Mamba for Modeling Dynamical Systems in a Limited Data Scenario | Hunter Quebedeaux; Tarek A. Elgohary
+Application of a State Space Based Neural Network Model for Uncertainty Propagation in Dynamical Systems | Pugazhenthi Sivasankar; Hunter Quebedeaux; Tarek A. Elgohary
+From Positive to Negative: On the Role of Negative Data in Enhancing Generative Models for Engineering Constraint Satisfaction | Lyle Regenwetter; Faez Ahmed
+@session Materials Systems | Miltos Alamaniotis
+@session Security Systems I | Na Li
+@session Learning Methods | Molei Tao
+@session Environmental Systems I | Nurcin Celik
+@session Security Systems II | Francesco Restuccia
+@session Tracking Systems | Salim Hariri {Salim Hariri Dblpdixccic}
+@session Environmental Systems II | Haibin Ling
+@session Aerospace Systems and Geomechanics | Marilyn Wolf {Marilyn Wolf Dblpdhgxgfgg}
+@session Automation and Robotics | Zachary A. Daniels
+@session AI/DL Techniques | Jie Wei {Jie Wei Dblpdfxdiaa}

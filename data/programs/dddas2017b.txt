@@ -1,0 +1,9 @@
+# DDDAS 2017, held with SASO 2017
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+DDDAMS-Based Border Surveillance and Crowd Control via Aerostats, UAVs, and Ground Sensors | Seunghan Lee {Seunghan Lee Dblpjcxiheg}; Sara Minaeian {Sara Minaeian Dblpbedxahga}; Yifei Yuan {Yifei Yuan Dblpafxegbc}; Jian Liu {Jian Liu Dblpdfxcjfyba}; Young-Jun Son {Young-Jun Son Dblpicxfife}
+Resilient Dynamic Data Driven Application Systems as a Service (rDaaS): A Design Overview | Salim Hariri {Salim Hariri Dblpdixccic}; Cihan Tunc {Cihan Tunc Dblpfixiiie}; Youakim Badr {Youakim Badr Dblpjdxfcb}
+Pulsar: Enabling Dynamic Data-Driven IoT Applications | Eduard Gibert Renart {Eduard Gibert Renart Dblpbgbxfddj}; Daniel Balouek-Thomert {Daniel Balouek-Thomert Dblpbgjxajjh}; Manish Parashar {Manish Parashar Dblppxmanishparashar}
+High Performance Machine Learning (HPML) Framework to Support DDDAS Decision Support Systems: Design Overview | Gregory Ditzler {Gregory Ditzler Dblphexhjhf}; Salim Hariri {Salim Hariri Dblpdixccic}; Ali Akoglu {Ali Akoglu Dblpgdxcadb}
+Cybersecurity Policies and Their Impact on Dynamic Data Driven Application Systems | Conrad S. Tucker {Conrad S. Tucker Dblpbdgxhjbg}; Mathew Burrows {Mathew Burrows Dblpcahxdfbh}; Kevin Lesniak {Kevin Lesniak Dblpcahxdefc}; Samuel Klein {Samuel Klein Dblpcahxdfcg}
