@@ -1,0 +1,21 @@
+# All DDDAS workshops. Each was held together with a bigger conference (host): saso = SASO (IEEE International Conference on Self-Adaptive and Self-Organizing Systems).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (none = held on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2016, dates: "August 9-12, 2016", place: "Hartford, CT, USA", web: "https://1dddas.org/conferencesworkshops", program: "", checked: false}   # DDDAS
+- {n: 2, year: 2017, dates: "August 7-9, 2017", place: "Cambridge, MA, USA", web: "https://1dddas.org/conferencesworkshops", program: "", checked: false}   # DDDAS
+- {n: 3, year: 2017, dates: "September 18-22, 2017", place: "Tucson, AZ, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/8063634/proceeding", program: "dddas2017b.txt", checked: true, host: saso}   # DDDAS
+- {n: 4, year: 2020, dates: "October 2-4, 2020", place: "online (planned in Boston, MA, USA)", web: "https://doi.org/10.1007/978-3-030-61725-7", program: "dddas2020.txt", checked: true}   # 3rd DDDAS
+- {n: 5, year: 2022, dates: "October 6-10, 2022", place: "Cambridge, MA, USA", web: "https://doi.org/10.1007/978-3-031-52670-1", program: "dddas2022.txt", checked: true}   # 4th DDDAS
+- {n: 6, year: 2024, dates: "November 6-8, 2024", place: "New Brunswick, NJ, USA", web: "https://doi.org/10.1007/978-3-031-94895-4", program: "dddas2024.txt", checked: true}   # 5th DDDAS
+- {n: 7, year: 2026, dates: "November 4-6, 2026", place: "New Brunswick, NJ, USA", web: "https://dddas2026.rutgers.edu/", program: "dddas2026.txt", checked: true}   # 6th DDDAS

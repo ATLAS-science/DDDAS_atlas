@@ -1,0 +1,58 @@
+# DDDAS 2022 (4th DDDAS), held on its own
+# source: https://1dddas.org/dddas2022; https://doi.org/10.1007/978-3-031-52670-1_2; https://doi.org/10.1007/978-3-031-52670-1_3; https://doi.org/10.1007/978-3-031-52670-1_4; https://doi.org/10.1007/978-3-031-52670-1_5; https://doi.org/10.1007/978-3-031-52670-1_6; https://doi.org/10.1007/978-3-031-52670-1_7; https://doi.org/10.1007/978-3-031-52670-1_8; https://doi.org/10.1007/978-3-031-52670-1_9; https://doi.org/10.1007/978-3-031-52670-1_10; https://doi.org/10.1007/978-3-031-52670-1_11; https://doi.org/10.1007/978-3-031-52670-1_12; https://doi.org/10.1007/978-3-031-52670-1_13; https://doi.org/10.1007/978-3-031-52670-1_14; https://doi.org/10.1007/978-3-031-52670-1_15; https://doi.org/10.1007/978-3-031-52670-1_16; https://doi.org/10.1007/978-3-031-52670-1_17; https://doi.org/10.1007/978-3-031-52670-1_18; https://doi.org/10.1007/978-3-031-52670-1_19; https://doi.org/10.1007/978-3-031-52670-1_20; https://doi.org/10.1007/978-3-031-52670-1_21; https://doi.org/10.1007/978-3-031-52670-1_22; https://doi.org/10.1007/978-3-031-52670-1_23; https://doi.org/10.1007/978-3-031-52670-1_24; https://doi.org/10.1007/978-3-031-52670-1_25; https://doi.org/10.1007/978-3-031-52670-1_26; https://doi.org/10.1007/978-3-031-52670-1_27; https://doi.org/10.1007/978-3-031-52670-1_28; https://doi.org/10.1007/978-3-031-52670-1_29; https://doi.org/10.1007/978-3-031-52670-1_30; https://doi.org/10.1007/978-3-031-52670-1_31; https://doi.org/10.1007/978-3-031-52670-1_32; https://doi.org/10.1007/978-3-031-52670-1_34; https://doi.org/10.1007/978-3-031-52670-1_35; https://doi.org/10.1007/978-3-031-52670-1_37; https://doi.org/10.1007/978-3-031-52670-1_38; https://doi.org/10.1007/978-3-031-52670-1_39; https://doi.org/10.1007/978-3-031-52670-1_40; https://doi.org/10.1007/978-3-031-52670-1_41; https://doi.org/10.1007/978-3-031-52670-1_42 (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@keynote DDDAS for Systems Analytics in Applied Mechanics | Yuri Bazilevs
+@keynote Computing for Emerging Aerospace Autonomous Vehicles | Sertac Karaman
+@keynote From Genomics to Therapeutics: Single-Cell Dissection and Manipulation of Disease Circuitry | Manolis Kellis
+@keynote Data Augmentation to Improve Adversarial Robustness of AI-Based Network Security Monitoring | Nathaniel D. Bastian {Nathaniel D. Bastian Dblpbdcxfidh}
+@keynote Improving Predictive Models for Environmental Monitoring using Distributed Spacecraft Autonomy | Sreeja Nag
+@keynote Towards Continual Unsupervised Data Driven Adaptive Learning | Andreas Savakis
+@panel Panel on Wildfires | Frederica Darema {Frederica Darema Dblpgfxfcbd} [moderator]; Sreeja Nag [moderator]; Ilkay Altintas {Ilkay Altintas Dblpjfxgehf}; Jan Coen; Fatemeh Afghah; Milton Halem {Milton Halem Dblpfdxbeji}; Thomas Huang; Mrinal Kumar; Kamran Mohseni
+@panel Seismic and Nuclear Explosion Monitoring Panel | Eli Baker; Karianne Bergen; Abdullah Mueen; Delaine Reiter; William Rodi; Jesse Williams
+Generalized Multifidelity Active Learning for Gaussian-process-based Reliability Analysis | Anirban Chaudhuri; Karen Willcox {Karen Willcox Dblpdbxdifb}
+Essential Properties of a Multimodal Hypersonic Object Detection and Tracking System | Zachary Mulhollan; Marco Gamarra; Anthony Vodacek; Matthew Hoffman
+Dynamic Airspace Control via Spatial Network Morphing | David Sacharny; Thomas Henderson; Nicola Wernecke
+On Formal Verification of Data-Driven Flight Awareness: Leveraging the Cramér-Rao Lower Bound of Stochastic Functional Time Series Models | Peiyuan Zhou; Saswata Paul; Airin Dutta; Carlos Varela; Fotis Kopsaftopoulos
+Coupled Sensor Configuration and Path-Planning in a Multimodal Threat Field | Chase L. St. Laurent; Raghvendra V. Cowlagi
+Geometric Solution to Probabilistic Admissible Region Based Track Initialization | Utkarsh Ranjan Mishra; Weston Faber; Suman Chakravorty; Islam Hussein; Benjamin Sunderland; Siamak Hesar
+Radar Cross-Section Modeling of Space Debris | Justin K. A. Henry; Ram M. Narayanan; Puneet Singla
+High-Resolution Imaging Satellite Constellation | Xiaohua Li; Lhamo Dorje; Yezhan Wang; Yu Chen; Erika Ardiles-Cruz
+Reachability Analysis to Track Non-cooperative Satellite in Cislunar Regime | David Schwab; Roshan Eapen; Puneet Singla
+Physics-Aware Machine Learning for Dynamic, Data-Driven Radar Target Recognition | Sevgi Zubeyde Gurbuz
+DDDAS for Optimized Design and Management of 5G and Beyond 5G (6G) Networks | Nurcin Celik; Frederica Darema {Frederica Darema Dblpgfxfcbd}; Temitope Runsewe; Walid Saad; Abdurrahman Yavuz
+DDDAS-Based Learning for Edge Computing at 5G and Beyond 5G | Temitope Runsewe; Abdurrahman Yavuz; Nurcin Celik; Walid Saad
+Monitoring and Secure Communications for Small Modular Reactors | Maria Pantopoulou {Maria Pantopoulou Dblpcifxaddb}; Stella Pantopoulou; Madeleine Roberts; Derek Kultgen; Lefteri Tsoukalas; Alexander Heifetz
+Data Augmentation of High-Rate Dynamic Testing via a Physics-Informed GAN Approach | Celso T. do Cabo; Mark Todisco; Zhu Mao
+Unsupervised Wave Physics-Informed Representation Learning for Guided Wavefield Reconstruction | Joel B. Harley; Benjamin Haeffele; Harsha Vardhan Tetali
+Passive Radio Frequency-Based 3D Indoor Positioning System via Ensemble Learning | Liangqi Yuan; Houlin Chen; Robert Ewing {Robert Ewing Dblpbgxddch}; Jia Li
+Deep Learning Approach for Data and Computing Efficient Situational Assessment and Awareness in Human Assistance and Disaster Response and Battlefield Damage Assessment Applications | Jie Wei {Jie Wei Dblpdfxdiaa}; Weicong Feng; Erik Blasch; Philip Morrone; Erika Ardiles-Cruz; Alex Aved
+SpecAL: Towards Active Learning for Semantic Segmentation of Hyperspectral Imagery | Aneesh Rangnekar; Emmett Ientilucci; Christopher Kanan; Matthew Hoffman
+Multimodal IR and RF Based Sensor System for Real-Time Human Target Detection, Identification, and Geolocation | Peng Cheng; Xinping Lin; Yunqi Zhang; Erik Blasch; Genshe Chen
+Learning Interacting Dynamic Systems with Neural Ordinary Differential Equations | Song Wen; Hao Wang; Dimitris Metaxas {Dimitris N. Metaxas Dblpmxdnmetaxas}
+Relational Active Feature Elicitation for DDDAS | Nandini Ramanan; Phillip Odom; Erik Blasch; Kristian Kersting; Sriraam Natarajan
+Explainable Human-in-the-Loop Dynamic Data-Driven Digital Twins | Nan Zhang; Rami Bahsoon {Rami Bahsoon Dblpgbxeega}; Nikos Tziritas; Georgios Theodoropoulos {Georgios Theodoropoulos Dblpfbxhfbeyb}
+Transmission Censoring and Information Fusion for Communication-Efficient Distributed Nonlinear Filtering | Ruixin Niu
+Distributed Estimation of the Pelagic Scattering Layer Using a Buoyancy Controlled Robotic System | Cong Wei; Derek A. Paley
+Towards a Data-Driven Bilinear Koopman Operator for Controlled Nonlinear Systems and Sensitivity Analysis | Damien Guého; Puneet Singla
+Tracking Dynamic Gaussian Density with a Theoretically Optimal Sliding Window Approach | Yinsong Wang; Yu Ding {Yu Ding Dblphhxgihb}; Shahin Shahrampour
+Dynamic Data-Driven Digital Twins for Blockchain Systems | Georgios Diamantopoulos; Nikos Tziritas; Rami Bahsoon {Rami Bahsoon Dblpgbxeega}; Georgios Theodoropoulos {Georgios Theodoropoulos Dblpfbxhfbeyb}
+Adversarial Forecasting Through Adversarial Risk Analysis Within a DDDAS Framework | Tahir Ekin; Roi Naveiro; Jose Manuel Camacho Rodriguez
+Power Grid Resilience: Data Gaps for Data-Driven Disruption Analysis | Maureen S. Golan; Javad Mohammadi; Erika Ardiles Cruz; David Ferris; Philip Morrone
+Attack-Resilient Cyber-Physical System State Estimation for Smart Grid Digital Twin Design | M. Rana; S. Shetty; Alex Aved; Erika Ardiles Cruz; David Ferris; Philip Morrone
+Applying DDDAS Principles for Realizing Optimized and Robust Deep Learning Models at the Edge | Robert Canady; Xingyu Zhou; Yogesh Barve; Daniel Balasubramanian {Daniel Balasubramanian Dblpecxfiaf}; Aniruddha Gokhale {Aniruddha Gokhale Dblpidxcih}
+DDDAS for Systems Analytics in Applied Mechanics | A. Korobenko; S. Niu; X. Deng; E. Zhang; V. Srivastava; Y. Bazilevs
+Towards Continual Unsupervised Data Driven Adaptive Learning | Andeas Savakis
+Using Dynamic Data Driven Cyberinfrastructure for Next Generation Disaster Intelligence | Ilkay Altintas {Ilkay Altintas Dblpjfxgehf}
+Autonomous Unmanned Aerial Vehicle Systems in Wildfire Detection and Management-Challenges and Opportunities | Fatemeh Afghah
+Role of Autonomous Unmanned Aerial Systems in Prescribed Burn Projects | Mrinal Kumar; Roger Williams; Amit Sanyal
+Towards a Dynamic Data Driven Wildfire Digital Twin (WDT): Impacts on Deforestation, Air Quality and Cardiopulmonary Disease | M. Halem {Milton Halem Dblpfdxbeji}; A. K. Kochanski; J. Mandel; J. Sleeman; B. Demoz; A. Bargteil; S. Patil; S. Shivadekar; A. Iorga; J. Dorband; J. Mackinnon; S. Chiao; Z. Yang; Ya. Yesha; J. Sorkin; E. Kalnay; S. Safa; C. Da
+An Earth System Digital Twin for Air Quality Analysis | Thomas Huang; Sina Hasheminassab; Olga Kalashnikova; Kyo Lee {Kyo Lee Dblpibxjiad}; Joe Roberts
+Dynamic Data-Driven Downscaling to Quantify Extreme Rainfall and Flood Loss Risk | Anamitra Saha; Joaquin Salas; Sai Ravela
+@session Aerospace Systems I | Frederica Darema {Frederica Darema Dblpgfxfcbd}
+@session Aerospace Systems II | Artem Korobenko
+@session Space Systems | Carlos A. Varela
+@session Network Systems | Nurcin Celik
+@session Systems Support Methods | Alex Aved
+@session Deep Learning I and II | Luda Werbos
+@session Tracking | Dimitris N. Metaxas {Dimitris N. Metaxas Dblpmxdnmetaxas}
+@session Security; Distributed Systems | Alex Aved

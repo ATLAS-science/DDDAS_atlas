@@ -1,0 +1,9 @@
+# One row per edition of DDDAS. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2016			August 9-12, 2016	Hartford, CT, USA	https://1dddas.org/conferencesworkshops
+2	2017			August 7-9, 2017	Cambridge, MA, USA	https://1dddas.org/conferencesworkshops
+3	2017		saso	September 18-22, 2017	Tucson, AZ, USA	https://ieeexplore.ieee.org/xpl/conhome/8063634/proceeding
+4	2020	3		October 2-4, 2020	online (planned in Boston, MA, USA)	https://doi.org/10.1007/978-3-030-61725-7
+5	2022	4		October 6-10, 2022	Cambridge, MA, USA	https://doi.org/10.1007/978-3-031-52670-1
+6	2024	5		November 6-8, 2024	New Brunswick, NJ, USA	https://doi.org/10.1007/978-3-031-94895-4
+7	2026	6		November 4-6, 2026	New Brunswick, NJ, USA	https://dddas2026.rutgers.edu/
